@@ -1,0 +1,1746 @@
+<?xml version="1.0"?>
+<gameList>
+	<game id="84371">
+		<path>./Piratas del Caribe - El cofre del hombre muerto [E].gba</path>
+		<name>Pirates of the Caribbean : Dead Man's Chest</name>
+		<desc>Basado en la continuación de la exitosa película original, "Piratas del Caribe: El cofre del hombre muerto" sigue a los inverosímiles héroes de la película mientras exploran y luchan en tierra y mar en una memorable búsqueda en busca del legendario Cofre del Hombre Muerto. El juego no solo presenta momentos emocionantes de la película, sino que también expande la fantasía de la franquicia al ofrecer emocionantes aventuras y lugares nuevos inspirados en el rico universo de "Piratas del Caribe".
+
+La versión de Game Boy Advance de "Piratas del Caribe: El cofre del hombre muerto" permite a los jugadores tomar el timón del Perla Negra como el Capitán Jack Sparrow en acción marítima tridimensional para combatir otros barcos o navegar hacia 15 islas. El juego incluye 50 mapas de aventuras de desplazamiento lateral.</desc>
+		<image>./images/Piratas del Caribe - El cofre del hombre muerto [E]-image.jpg</image>
+		<video>./videos/Piratas del Caribe - El cofre del hombre muerto [E]-video.mp4</video>
+		<marquee>./images/Piratas del Caribe - El cofre del hombre muerto [E]-marquee.png</marquee>
+		<thumbnail>./images/Piratas del Caribe - El cofre del hombre muerto [E]-thumb.png</thumbnail>
+		<fanart>./images/Piratas del Caribe - El cofre del hombre muerto [E]-fanart.jpg</fanart>
+		<manual>./manuals/Piratas del Caribe - El cofre del hombre muerto [E]-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>20060607T000000</releasedate>
+		<developer>Amaze Entertainment</developer>
+		<publisher>Buena Vista Interactive</publisher>
+		<genre>Aventura</genre>
+		<players>1</players>
+		<md5>c13785f8c7f0342d4c96c294e600e338</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>C13785F8C7F0342D4C96C294E600E338</cheevosHash>
+		<cheevosId>9284</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T032952" />
+	</game>
+	<game id="3857">
+		<path>./Donkey Kong Country 3  [E].gba</path>
+		<name>Donkey Kong Country 3</name>
+		<desc>Vuelve a visitar Donkey Kong Island y únete a la familia Kong para su última aventura. Los Kremlings tienen un nuevo líder misterioso llamado KAOS y están a la altura de sus travesuras habituales, incluso capturando a Donkey Kong y Diddy Kong. Ahora le toca a Dixie Kong y al nuevo Kong, un bebé gigante llamado Kiddy, rescatar a los dos simios desaparecidos.</desc>
+		<image>./images/Donkey Kong Country 3  [E]-image.jpg</image>
+		<video>./videos/Donkey Kong Country 3  [E]-video.mp4</video>
+		<marquee>./images/Donkey Kong Country 3  [E]-marquee.png</marquee>
+		<thumbnail>./images/Donkey Kong Country 3  [E]-thumb.png</thumbnail>
+		<fanart>./images/Donkey Kong Country 3  [E]-fanart.jpg</fanart>
+		<manual>./manuals/Donkey Kong Country 3  [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20051107T000000</releasedate>
+		<developer>Rareware</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Donkey Kong</family>
+		<players>1-2</players>
+		<md5>d7f41d490bcb72f0711b070de85a8c8b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>D7F41D490BCB72F0711B070DE85A8C8B</cheevosHash>
+		<cheevosId>752</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033019" />
+	</game>
+	<game id="3870">
+		<path>./Need For Speed Underground 1.gba</path>
+		<name>Need for Speed : Underground</name>
+		<desc>Need For Speed: Underground es el séptimo juego de la larga serie de carreras Need For Speed. El subterráneo gira en torno al trazado nocturno ilegal con autos importados muy modificados y ha sido muy influenciado por la película "The Fast And The Furious" y su secuela. Los jugadores tienen la oportunidad de construir su propia máquina de carreras casi desde cero, con cientos o reales. partes con licencia y muchos autos con licencia, incluidos el Mazda RX-7 y el Nissan Skyline GT-R. El juego también presenta más de 100 carreras para un jugador y una banda sonora de hiphop / hardrock que incluye artistas como Mystikal, Rob Zombie y The Crystal Method.</desc>
+		<image>./images/Need For Speed Underground 1-image.jpg</image>
+		<video>./videos/Need For Speed Underground 1-video.mp4</video>
+		<marquee>./images/Need For Speed Underground 1-marquee.png</marquee>
+		<thumbnail>./images/Need For Speed Underground 1-thumb.png</thumbnail>
+		<fanart>./images/Need For Speed Underground 1-fanart.jpg</fanart>
+		<manual>./manuals/Need For Speed Underground 1-manual.pdf</manual>
+		<rating>0.5</rating>
+		<releasedate>20031218T000000</releasedate>
+		<developer>Pocketeers</developer>
+		<publisher>EA Games</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Need for Speed</family>
+		<players>1-4</players>
+		<md5>9d91f51ad5d0df11c4d210eb67944394</md5>
+		<lang>en</lang>
+		<cheevosHash>9D91F51AD5D0DF11C4D210EB67944394</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033040" />
+	</game>
+	<game id="3898">
+		<path>./Donkey Kong Country 2  [E].gba</path>
+		<name>Donkey Kong Country 2</name>
+		<desc>La serie Donkey Kong Country regresa a Game Boy Advance en una secuela que presenta a Dixie Kong. Ella y Diddy Kong deben unirse para rescatar a Donkey Kong del malvado Kaptain K. Rool. Jugarás como Diddy y Dixie, y dominarás sus diferentes ataques. Pon a prueba tus habilidades y supera el reloj en Diddy's Dash, o compite contra tus amigos para ver quién es el más rápido. Puedes jugar solo o desafiar a tus amigos en nuevos juegos de bonificación como Funky's Flights y Bag a Bug.</desc>
+		<image>./images/Donkey Kong Country 2  [E]-image.jpg</image>
+		<video>./videos/Donkey Kong Country 2  [E]-video.mp4</video>
+		<marquee>./images/Donkey Kong Country 2  [E]-marquee.png</marquee>
+		<thumbnail>./images/Donkey Kong Country 2  [E]-thumb.png</thumbnail>
+		<fanart>./images/Donkey Kong Country 2  [E]-fanart.jpg</fanart>
+		<manual>./manuals/Donkey Kong Country 2  [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20041115T000000</releasedate>
+		<developer>Rareware</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Donkey Kong</family>
+		<players>1-4</players>
+		<md5>86a1c5aae8afe04acaf1ae475249e9ba</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>86A1C5AAE8AFE04ACAF1AE475249E9BA</cheevosHash>
+		<cheevosId>751</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033051" />
+	</game>
+	<game id="3883">
+		<path>./Mario Party Advance [E].gba</path>
+		<name>Mario Party Advance</name>
+		<desc>La primera encarnación portátil de la serie Mario Party, Mario Party Advance, sacude bastante las cosas en el GBA. Con el enfoque en el jugador individual, hay todo tipo de minijuegos para un jugador, un tablero gigante para un jugador para atravesar en lugar de varios (Shroom City) y todo tipo de Gaddgets y modos de juego diferentes para disfrutar .
+
+La experiencia principal para un jugador implica viajar a través de "Shroom City", que es una desviación importante de la configuración estándar en los títulos anteriores de Mario Party. Tienes la opción de ser Mario, Luigi, Peach o Yoshi, y dependiendo de a quién elijas, comenzarás en un lugar diferente en el tablero, que es bastante grande.</desc>
+		<image>./images/Mario Party Advance [E]-image.jpg</image>
+		<video>./videos/Mario Party Advance [E]-video.mp4</video>
+		<marquee>./images/Mario Party Advance [E]-marquee.png</marquee>
+		<thumbnail>./images/Mario Party Advance [E]-thumb.png</thumbnail>
+		<fanart>./images/Mario Party Advance [E]-fanart.jpg</fanart>
+		<manual>./manuals/Mario Party Advance [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20050328T000000</releasedate>
+		<developer>A.I</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de mesa</genre>
+		<family>Mario Party</family>
+		<players>1-2</players>
+		<md5>0acbc949fc02ec0abd9e1825c03b8973</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>0ACBC949FC02EC0ABD9E1825C03B8973</cheevosHash>
+		<cheevosId>5093</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033127" />
+	</game>
+	<game id="3930">
+		<path>./Tekken Advance.GBA</path>
+		<name>Tekken Advance</name>
+		<desc>Tekken Advance es un juego de lucha lanzado para Game Boy Advance. Este no está dentro de la trama de Tekken, puesto que no sigue la historia y está basado solamente en Tekken 3. Con diez personajes jugables, múltiples modos de juego y con soporte de cable de enlace para dos jugadores, Tekken Advance es un port del juego de lucha arcade original.
+Encontrarás a todos tus luchadores favoritos, incluidos Jin Kazama, Paul Phoenix, Forest Law y Gun Jack, así como Hwoarang, King, Ling Xiaoyu, Nina Williams, Heihachi y Yoshimitsu. Esta versión de Tekken solo está disponible en Game Boy Advance.</desc>
+		<image>./images/Tekken Advance-image.jpg</image>
+		<video>./videos/Tekken Advance-video.mp4</video>
+		<marquee>./images/Tekken Advance-marquee.png</marquee>
+		<thumbnail>./images/Tekken Advance-thumb.png</thumbnail>
+		<fanart>./images/Tekken Advance-fanart.jpg</fanart>
+		<manual>./manuals/Tekken Advance-manual.pdf</manual>
+		<rating>0.55</rating>
+		<releasedate>20020128T000000</releasedate>
+		<developer>Eighting</developer>
+		<publisher>Infogrames</publisher>
+		<genre>Lucha</genre>
+		<family>Tekken</family>
+		<players>1-2</players>
+		<md5>5d8788e5f864d576846c5fbf0a4c827a</md5>
+		<lang>en</lang>
+		<cheevosHash>5D8788E5F864D576846C5FBF0A4C827A</cheevosHash>
+		<cheevosId>2169</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033138" />
+	</game>
+	<game id="3814">
+		<path>./Harry Potter IV - El Caliz del Fuego [E].gba</path>
+		<name>Harry Potter and the Goblet of Fire</name>
+		<desc>Harry, Ron y Hermione están de regreso en Harry Potter y el cáliz de fuego, un juego basado en el cuarto libro de J.K. Rowling. El juego sigue a Harry, el mago en entrenamiento, mientras se enfrenta a un dragón que escupe fuego, rescata a amigos de las profundidades heladas del Lago Negro y navega por los corredores retorcidos de un laberinto. Como Harry, Ron o Hermione, puedes lanzar una variedad de hechizos tanto en modo cooperativo como para un jugador.</desc>
+		<image>./images/Harry Potter IV - El Caliz del Fuego [E]-image.jpg</image>
+		<video>./videos/Harry Potter IV - El Caliz del Fuego [E]-video.mp4</video>
+		<marquee>./images/Harry Potter IV - El Caliz del Fuego [E]-marquee.png</marquee>
+		<thumbnail>./images/Harry Potter IV - El Caliz del Fuego [E]-thumb.png</thumbnail>
+		<fanart>./images/Harry Potter IV - El Caliz del Fuego [E]-fanart.jpg</fanart>
+		<manual>./manuals/Harry Potter IV - El Caliz del Fuego [E]-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20051108T000000</releasedate>
+		<developer>Magic Pockets</developer>
+		<publisher>EA Games</publisher>
+		<genre>Aventura</genre>
+		<family>Harry Potter</family>
+		<players>1-2</players>
+		<md5>d228b8cfeda28ba875f3c355f04d53e3</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>D228B8CFEDA28BA875F3C355F04D53E3</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033214" />
+	</game>
+	<game id="3863">
+		<path>./Super Street Fighter II Turbo Revival.gba</path>
+		<name>Super Street Fighter II Turbo Revival</name>
+		<desc>La obra maestra intemporal de Street Fighter de Capcom conquista el sistema Game Boy Advance. Elige entre más de 16 peleadores del universo de Street Fighter y ejecuta movimientos especiales y súper combos para causar estragos en tu oponente y convertirte en el mejor luchador callejero del mundo. La animación ultrarrápida, los gráficos increíbles y el juego característico de Capcom hacen de Super Street Fighter II Turbo el juego de lucha más respetado de todos los tiempos.</desc>
+		<image>./images/Super Street Fighter II Turbo Revival-image.jpg</image>
+		<video>./videos/Super Street Fighter II Turbo Revival-video.mp4</video>
+		<marquee>./images/Super Street Fighter II Turbo Revival-marquee.png</marquee>
+		<thumbnail>./images/Super Street Fighter II Turbo Revival-thumb.png</thumbnail>
+		<fanart>./images/Super Street Fighter II Turbo Revival-fanart.jpg</fanart>
+		<manual>./manuals/Super Street Fighter II Turbo Revival-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20011031T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Lucha</genre>
+		<family>Street Fighter</family>
+		<players>1-2</players>
+		<md5>b9e0b9a3d0b7afbde1aaf9a26a827723</md5>
+		<lang>en</lang>
+		<cheevosHash>B9E0B9A3D0B7AFBDE1AAF9A26A827723</cheevosHash>
+		<cheevosId>2585</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033230" />
+	</game>
+	<game id="3778">
+		<path>./Final Fantasy V Advance [E].gba</path>
+		<name>Final Fantasy V Advance</name>
+		<desc>Los vientos fallan. Los barcos se detienen, incapaces de llenar sus velas. El mundo corre hasta el final. A menos que un puñado de héroes pueda proteger los cristales restantes, el mundo se arruinará. ¡Embárcate en una gran aventura en la mejor versión de FINAL FANTASY V jamás lanzada!</desc>
+		<image>./images/Final Fantasy V Advance [E]-image.jpg</image>
+		<video>./videos/Final Fantasy V Advance [E]-video.mp4</video>
+		<marquee>./images/Final Fantasy V Advance [E]-marquee.png</marquee>
+		<thumbnail>./images/Final Fantasy V Advance [E]-thumb.png</thumbnail>
+		<fanart>./images/Final Fantasy V Advance [E]-fanart.jpg</fanart>
+		<manual>./manuals/Final Fantasy V Advance [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20061106T000000</releasedate>
+		<developer>Square Enix</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Final Fantasy</family>
+		<players>1</players>
+		<md5>ebc874a9ffabaacd7ea1a3e128dd97d3</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>EBC874A9FFABAACD7EA1A3E128DD97D3</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033243" />
+	</game>
+	<game id="3776">
+		<path>./Castlevania Aria of Sorrow [E].gba</path>
+		<name>Castlevania : Aria of Sorrow</name>
+		<desc>El año es 2035 y Soma Cruz está a punto de ser testigo del primer eclipse solar del siglo 21 cuando de repente se desmaya - sólo para despertar dentro de un misterioso castillo. Como Soma, debe navegar por los laberintos del castillo mientras se enfrenta a peligrosos monstruos a cada paso. Pero ten cuidado, ¡debes escapar antes de que el mal te consuma!</desc>
+		<image>./images/Castlevania Aria of Sorrow [E]-image.jpg</image>
+		<video>./videos/Castlevania Aria of Sorrow [E]-video.mp4</video>
+		<marquee>./images/Castlevania Aria of Sorrow [E]-marquee.png</marquee>
+		<thumbnail>./images/Castlevania Aria of Sorrow [E]-thumb.png</thumbnail>
+		<fanart>./images/Castlevania Aria of Sorrow [E]-fanart.jpg</fanart>
+		<manual>./manuals/Castlevania Aria of Sorrow [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20030509T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Konami</publisher>
+		<genre>Acción / Aventura</genre>
+		<family>Castlevania</family>
+		<players>1</players>
+		<md5>bc1c2f083fc92428bf9e20a3998716f2</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>BC1C2F083FC92428BF9E20A3998716F2</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033310" />
+	</game>
+	<game id="3935">
+		<path>./Astroboy - Omega Factor [E].gba</path>
+		<name>Astro Boy : Omega Factor</name>
+		<desc>Únete a Astro, el superhéroe robótico con una mente humana, en una búsqueda para reunir a la raza robótica con los humanos. Astro usa sus siete súper habilidades para enfrentarse contra Atlas, Blue Knight y otros más de 40 personajes. El juego trae juegos clásicos en 2D al Game Boy Advance junto con una historia original de siete episodios. Jugando como Astro Boy, aprenderás sobre la justicia, la compasión, el mal, el coraje y la historia de Astro Boy, todo mientras construyes el Factor Omega de Astro y fortaleces su carácter y habilidades sobrehumanas.</desc>
+		<image>./images/Astroboy - Omega Factor [E]-image.jpg</image>
+		<video>./videos/Astroboy - Omega Factor [E]-video.mp4</video>
+		<marquee>./images/Astroboy - Omega Factor [E]-marquee.png</marquee>
+		<thumbnail>./images/Astroboy - Omega Factor [E]-thumb.png</thumbnail>
+		<fanart>./images/Astroboy - Omega Factor [E]-fanart.jpg</fanart>
+		<manual>./manuals/Astroboy - Omega Factor [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20050218T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>THQ</publisher>
+		<genre>Plataforma</genre>
+		<family>Astro Boy</family>
+		<players>1</players>
+		<md5>8d5b5381539fcad4df2bc7902a432dee</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>8D5B5381539FCAD4DF2BC7902A432DEE</cheevosHash>
+		<cheevosId>2203</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033321" />
+	</game>
+	<game id="84409">
+		<path>./Pokémon Verde hoja [E].gba</path>
+		<name>Pokémon LeafGreen Version</name>
+		<desc>Pokémon Rojo Fuego Version y Verde Hoja son remakes mejorados de los videojuegos originales Pokémon Rojo y Azul, que se lanzaron en 1996. Se lanzaron por primera vez en Japón en enero de 2004 y en Norteamérica y Europa en septiembre y octubre del mismo año respectivamente. Los dos juegos tienen la distinción de ser los primeros remakes mejorados de juegos anteriores dentro de la franquicia Pokémon.</desc>
+		<image>./images/Pokémon Verde hoja [E]-image.jpg</image>
+		<video>./videos/Pokémon Verde hoja [E]-video.mp4</video>
+		<marquee>./images/Pokémon Verde hoja [E]-marquee.png</marquee>
+		<thumbnail>./images/Pokémon Verde hoja [E]-thumb.png</thumbnail>
+		<fanart>./images/Pokémon Verde hoja [E]-fanart.jpg</fanart>
+		<manual>./manuals/Pokémon Verde hoja [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20041001T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Pokémon</family>
+		<players>1-4</players>
+		<md5>765178ed4d402033ef7ed6b82d059f5a</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>765178ED4D402033EF7ED6B82D059F5A</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033341" />
+	</game>
+	<game id="3765">
+		<path>./Final Fantasy VI Advance [E].gba</path>
+		<name>Final Fantasy VI Advance</name>
+		<desc>Final Fantasy VI es la reedición para GBA del tercer episodio lanzado en Super Nintendo y que marca un punto de inflexión en la saga de Final Fantasy con un lado más oscuro y trágico que nunca. 1000 años después de una guerra terrible, la magia ha desaparecido casi por completo a favor de la tecnología Magitek que le da al Imperio el poder total sobre el mundo. Los Returners, un grupo de rebeldes liderados por Lock, intenta enfrentarse al poder del Imperio.</desc>
+		<image>./images/Final Fantasy VI Advance [E]-image.jpg</image>
+		<video>./videos/Final Fantasy VI Advance [E]-video.mp4</video>
+		<marquee>./images/Final Fantasy VI Advance [E]-marquee.png</marquee>
+		<thumbnail>./images/Final Fantasy VI Advance [E]-thumb.png</thumbnail>
+		<fanart>./images/Final Fantasy VI Advance [E]-fanart.jpg</fanart>
+		<manual>./manuals/Final Fantasy VI Advance [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20070205T000000</releasedate>
+		<developer>TOSE</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Final Fantasy</family>
+		<players>1</players>
+		<md5>7f6bf3b4d84f113aa454136e5b53fd77</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>7F6BF3B4D84F113AA454136E5B53FD77</cheevosHash>
+		<cheevosId>765</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033403" />
+	</game>
+	<game id="3845">
+		<path>./Sonic Advance 1.gba</path>
+		<name>Sonic Advance</name>
+		<desc>Sonic the Hedgehog ha llegado para su primera aventura en una consola Nintendo. Sonic Advance combina elementos de la serie original de Sonic en Sega's Genesis, así como de la serie Dreamcast Sonic Adventure. Elige entre Sonic, Knuckles, Tails o Amy y llévalos a través de un nivel tras otro de juego increíblemente rápido y recolección de anillos, esquivando a los enemigos en tu camino hacia el enfrentamiento final con el Dr. Robotnik (también conocido como Dr. Eggman). Recoge Chaos Emeralds en el camino para transformarte en Super Sonic para mayor velocidad, y entrena a tu Chao para intercambiarlos en Sonic Adventure 2 Battle en Nintendo Gamecube. Y si eso no fuera suficiente, también puedes jugar modos de batalla de 4 jugadores con tus compañeros, usando el game cart entre 4 GBA.</desc>
+		<image>./images/Sonic Advance 1-image.jpg</image>
+		<video>./videos/Sonic Advance 1-video.mp4</video>
+		<marquee>./images/Sonic Advance 1-marquee.png</marquee>
+		<thumbnail>./images/Sonic Advance 1-thumb.png</thumbnail>
+		<fanart>./images/Sonic Advance 1-fanart.jpg</fanart>
+		<manual>./manuals/Sonic Advance 1-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20020203T000000</releasedate>
+		<developer>Sonic Team</developer>
+		<publisher>SEGA</publisher>
+		<genre>Plataforma</genre>
+		<family>Sonic</family>
+		<players>1-4</players>
+		<md5>49ecc8ef1988e7ae81fbda1b4cf71eed</md5>
+		<lang>en</lang>
+		<cheevosHash>49ECC8EF1988E7AE81FBDA1B4CF71EED</cheevosHash>
+		<cheevosId>793</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033417" />
+	</game>
+	<game id="84411">
+		<path>./Pokemon Rubi [E].gba</path>
+		<name>Pokémon Ruby Version</name>
+		<desc>La carrera para Hacerte con todos está de nuevo en Pokemon - Versión Rubí. Esta entrada en la serie de Pokemon cuenta con una nueva historia e impresionantes nuevos Pokemons. Una de las mayores adicciones a Pokemon - Versión Rubí es el sistema de batalla de dos contra dos, que te permite conectarte con tres amigos para luchar de forma competitiva o cooperativa. También puedes mostrar la frescura, belleza, inteligencia y dureza de tus Pokemon en los concursos de Pokemon. Con Pokemon 2 Vs 2 y una región totalmente nueva de Hoenn para explorar, lleva la experiencia de Pokemon al siguiente nivel.</desc>
+		<image>./images/Pokemon Rubi [E]-image.jpg</image>
+		<video>./videos/Pokemon Rubi [E]-video.mp4</video>
+		<marquee>./images/Pokemon Rubi [E]-marquee.png</marquee>
+		<thumbnail>./images/Pokemon Rubi [E]-thumb.png</thumbnail>
+		<fanart>./images/Pokemon Rubi [E]-fanart.jpg</fanart>
+		<manual>./manuals/Pokemon Rubi [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20030725T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Pokémon</family>
+		<players>1-4</players>
+		<md5>69cba3fd3b5b85d6e559fa19a929066e</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>69CBA3FD3B5B85D6E559FA19A929066E</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033440" />
+	</game>
+	<game id="3762">
+		<path>./Mario &amp; Luigi Superstar Saga [E].gba</path>
+		<name>Mario &amp; Luigi : Superstar Saga</name>
+		<desc>¡Una bruja malvada ha reemplazado el discurso de la princesa Peach con explosivos! Mario y Luigi deben volver a rescatarla, pero esta vez emplean la ayuda de Bowser, su enemigo jurado. Mario y Luigi deben aprender nuevos movimientos y combinar poderes para luchar contra los enemigos y acercarse al castillo de la bruja. Guía a este grupo poco probable a través de una gran cantidad de minijuegos como Border Jump y Mystery Carts. Combina los poderes de Mario y Luigi para realizar movimientos especiales de equipo. Sumérgete en este mundo brillante, caricaturesco y humorístico, completo con música exitosa presentada en juegos anteriores de Mario.</desc>
+		<image>./images/Mario &amp; Luigi Superstar Saga [E]-image.jpg</image>
+		<video>./videos/Mario &amp; Luigi Superstar Saga [E]-video.mp4</video>
+		<marquee>./images/Mario &amp; Luigi Superstar Saga [E]-marquee.png</marquee>
+		<thumbnail>./images/Mario &amp; Luigi Superstar Saga [E]-thumb.png</thumbnail>
+		<fanart>./images/Mario &amp; Luigi Superstar Saga [E]-fanart.jpg</fanart>
+		<manual>./manuals/Mario &amp; Luigi Superstar Saga [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20031117T000000</releasedate>
+		<developer>Alpha Dream</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20250630T004533</lastplayed>
+		<md5>3b50b9f9e13e271ead33ee5a234650a9</md5>
+		<gametime>13093</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>3B50B9F9E13E271EAD33EE5A234650A9</cheevosHash>
+		<cheevosId>771</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033502" />
+	</game>
+	<game id="4032">
+		<path>./Naruto - Ninja Council.gba</path>
+		<name>Naruto : Ninja Council</name>
+		<desc>Juego de acción basado en el manga Shonen Jump. Métete en la piel del héroe de la serie Uzamaki Naruto y ábrete paso a lo largo de los niveles de scroll lateral con la ayuda de Sasuke y Kakashi.</desc>
+		<image>./images/Naruto - Ninja Council-image.jpg</image>
+		<video>./videos/Naruto - Ninja Council-video.mp4</video>
+		<marquee>./images/Naruto - Ninja Council-marquee.png</marquee>
+		<thumbnail>./images/Naruto - Ninja Council-thumb.png</thumbnail>
+		<fanart>./images/Naruto - Ninja Council-fanart.jpg</fanart>
+		<manual>./manuals/Naruto - Ninja Council-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20060307T000000</releasedate>
+		<developer>Aspect</developer>
+		<publisher>D3 Publisher</publisher>
+		<genre>Lucha</genre>
+		<family>Naruto</family>
+		<players>1</players>
+		<md5>dffc7306234751e18b163fbf3e925f1b</md5>
+		<lang>en</lang>
+		<cheevosHash>DFFC7306234751E18B163FBF3E925F1B</cheevosHash>
+		<cheevosId>787</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033554" />
+	</game>
+	<game id="3970">
+		<path>./Spyro - Season of Ice [E].gba</path>
+		<name>Spyro : Season of Ice</name>
+		<desc>Spyro y Sparx están de vacaciones con Bianca y Hunter, cuando Hunter entra en pánico al confundir un globo con una oveja en un platillo volador. Spyro encuentra en el globo un mensaje de Zoe pidiendo ayuda a Grendor que está secuestrando hadas. Bianca dejó su libro de hechizos en la biblioteca mientras buscaba folletos navideños. Grendor había estado buscando en la biblioteca de Bianca y encontró el libro de hechizos de Bianca. Lo probó, con la esperanza de convertirse en un mago poderoso, sin embargo, lo leyó al revés y se convirtió en un Rhynoc de dos cabezas con 4 dolores de cabeza. Planeaba capturar a todas las hadas y usar sus alas para curar su problema. Spyro y sus amigos se dirigen para evitar que Grendor lleve a cabo sus planes.
+
+Después de que Spyro atraviesa muchos niveles (incluido un primer enfrentamiento con Grendor) y salva a todas las hadas además de la propia Zoe, se enfrenta a Grendor por segunda vez y vuelve a derrotar, rescatando a Zoe. Una vez libre, Zoe regaña ligeramente a Grendor por causar problemas, luego usa su magia para curarlo de su cabeza extra y todos sus dolores de cabeza. Grendor se disculpa por sus acciones y Spyro y sus amigos regresan a sus vacaciones.</desc>
+		<image>./images/Spyro - Season of Ice [E]-image.jpg</image>
+		<video>./videos/Spyro - Season of Ice [E]-video.mp4</video>
+		<marquee>./images/Spyro - Season of Ice [E]-marquee.png</marquee>
+		<thumbnail>./images/Spyro - Season of Ice [E]-thumb.png</thumbnail>
+		<fanart>./images/Spyro - Season of Ice [E]-fanart.jpg</fanart>
+		<manual>./manuals/Spyro - Season of Ice [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20011101T000000</releasedate>
+		<developer>Digital Eclipse</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Plataforma</genre>
+		<family>Spyro</family>
+		<players>1</players>
+		<md5>76aad0726be3ac24f3c5a7a8e64379d3</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>76AAD0726BE3AC24F3C5A7A8E64379D3</cheevosHash>
+		<cheevosId>4203</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033628" />
+	</game>
+	<game id="84712">
+		<path>./Super Mario Advance 2 - Super Mario World.gba</path>
+		<name>Super Mario World: Super Mario Advance 2</name>
+		<desc>Bowser y su equipo de crueles Koopalings se han apoderado de Dinosaur Island, pero afortunadamente, Mario y Luigi están dispuestos a patear Koopa. Mientras montan en Yoshi, buscan P-Switches, encuentran caminos secretos, disparan bolas de fuego y se elevan hacia el cielo con el Cabo, necesitarán usar todos los trucos del manual del plomero. Dino Rhinos, Chargin 'Chucks y una gran cantidad de enemigos inolvidables te esperan en una de las aventuras más grandes y desafiantes de Mario Bros.
+-¡Los 96 niveles en la palma de tu mano! Monta a Yoshi desde el espeluznante Forest of Illusion hasta la súper dura Star Road: todo, desde el clásico de Super NES está aquí, potenciado con características completamente nuevas para Game Boy Advance.
+-Luigi está listo, ¡así que elige un hermano y vete! Ahora puedes jugar como Mario o su hermano, Luigi, que puede saltar y volar más alto que su famoso hermano. ¿Qué hermano es el mejor para cada etapa?
+-¡Conéctese! Con un solo paquete de juegos, conecta a cuatro jugadores y juega al eterno juego arcade de Mario Bros. ¡Incluso puedes conectarte con Super Mario Advance Game Paks para la locura de Multi-Pak!</desc>
+		<image>./images/Super Mario Advance 2 - Super Mario World-image.jpg</image>
+		<video>./videos/Super Mario Advance 2 - Super Mario World-video.mp4</video>
+		<marquee>./images/Super Mario Advance 2 - Super Mario World-marquee.png</marquee>
+		<thumbnail>./images/Super Mario Advance 2 - Super Mario World-thumb.png</thumbnail>
+		<fanart>./images/Super Mario Advance 2 - Super Mario World-fanart.jpg</fanart>
+		<manual>./manuals/Super Mario Advance 2 - Super Mario World-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20020211T000000</releasedate>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<players>1-2</players>
+		<md5>2f660377581b7e48c06131f56c791b72</md5>
+		<lang>en</lang>
+		<cheevosHash>2F660377581B7E48C06131F56C791B72</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033645" />
+	</game>
+	<game id="3820">
+		<path>./Super Mario Advance 1.gba</path>
+		<name>Super Mario Advance</name>
+		<desc>Super Mario Advance es la adaptación para GBA de Super Mario Bros 2 lanzada en NES. Este episodio marca un punto de inflexión en la serie, ya que presenta la posibilidad de elegir su personaje. Encarna al famoso tándem de plomeros de bigote, la princesa Peach o su compañero Toad en una aventura mágica. Debes salvar a los habitantes del mundo de los sueños de las garras de la verruga ignorante, el tirano batracio. Esta versión ofrece como bonificación una versión renovada del juego Mario Bros.</desc>
+		<image>./images/Super Mario Advance 1-image.jpg</image>
+		<video>./videos/Super Mario Advance 1-video.mp4</video>
+		<marquee>./images/Super Mario Advance 1-marquee.png</marquee>
+		<thumbnail>./images/Super Mario Advance 1-thumb.png</thumbnail>
+		<fanart>./images/Super Mario Advance 1-fanart.jpg</fanart>
+		<manual>./manuals/Super Mario Advance 1-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20010610T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Mario</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20240720T142143</lastplayed>
+		<md5>7b0c63d4080f79396c0545a86cc1adba</md5>
+		<gametime>324</gametime>
+		<lang>en</lang>
+		<cheevosHash>7B0C63D4080F79396C0545A86CC1ADBA</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033701" />
+	</game>
+	<game id="84394">
+		<path>./Pokemon Mundo misterioso [E].gba</path>
+		<name>Pokémon Mystery Dungeon : Red Rescue Team</name>
+		<desc>En este juego nos despertamos descubriendo que nos hemos convertido en un Pokémon en un mundo necesitado de nuestra ayuda. Un mundo habitado sólo por Pokémon pero que está siendo asolado por desastres naturales que han dejado a muchos Pokémon atrapados en cuevas y mazmorras.
+
+Nuestro objetivo será crear un equipo de rescate y por ello nos darán una base de rescate para descansar y poder pensar como ayudar a los otros Pokémon y luchar con un grupo de Pokémon que fingen ser un equipo de rescate con la intención de dominar el mundo. A medida que cumplamos misiones se irá revelando la historia que nos transformó en Pokémon y cómo volver a ser humano.</desc>
+		<image>./images/Pokemon Mundo misterioso [E]-image.jpg</image>
+		<video>./videos/Pokemon Mundo misterioso [E]-video.mp4</video>
+		<marquee>./images/Pokemon Mundo misterioso [E]-marquee.png</marquee>
+		<thumbnail>./images/Pokemon Mundo misterioso [E]-thumb.png</thumbnail>
+		<fanart>./images/Pokemon Mundo misterioso [E]-fanart.jpg</fanart>
+		<manual>./manuals/Pokemon Mundo misterioso [E]-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>20061110T000000</releasedate>
+		<developer>Chunsoft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Pokémon</family>
+		<players>1</players>
+		<md5>9837da1fdfe900c52f2109d9718d4e85</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>9837DA1FDFE900C52F2109D9718D4E85</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033711" />
+	</game>
+	<game id="84408">
+		<path>./Pokémon Rojo fuego [E].gba</path>
+		<name>Pokémon FireRed Version</name>
+		<desc>Pokémon Edición Rojo Fuego es una reedición de la primera entrega de la saga para Game Boy, en la que encarnaremos a un joven del Pueblo Paleta que sueña con convertirse en el mejor entrenador Pokémon de la historia, con un montón de numerosos nuevos Pokémon que capturar!</desc>
+		<image>./images/Pokémon Rojo fuego [E]-image.jpg</image>
+		<video>./videos/Pokémon Rojo fuego [E]-video.mp4</video>
+		<marquee>./images/Pokémon Rojo fuego [E]-marquee.png</marquee>
+		<thumbnail>./images/Pokémon Rojo fuego [E]-thumb.png</thumbnail>
+		<fanart>./images/Pokémon Rojo fuego [E]-fanart.jpg</fanart>
+		<manual>./manuals/Pokémon Rojo fuego [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20041001T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Juegos de rol</genre>
+		<family>Pokémon</family>
+		<players>1-4</players>
+		<md5>c629272c5e0111930a240623b6c239f0</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>C629272C5E0111930A240623B6C239F0</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033723" />
+	</game>
+	<game id="4027">
+		<path>./Mario Golf - Advance Tour [E].gba</path>
+		<name>Mario Golf : Advance Tour</name>
+		<desc>¡Coja sus palos y emprenda el camino hacia la perfección del golf en esta aventura de juego de rol! Charle con los lugareños en las clínicas de golf, perfeccione sus habilidades en desafíos como Club Slots y Go-Go Gates, ¡y trate de convertirse en el campeón de todos los clubes de campo! Los residentes del Reino Champiñón se enfrentan solo a los mejores.</desc>
+		<image>./images/Mario Golf - Advance Tour [E]-image.jpg</image>
+		<video>./videos/Mario Golf - Advance Tour [E]-video.mp4</video>
+		<marquee>./images/Mario Golf - Advance Tour [E]-marquee.png</marquee>
+		<thumbnail>./images/Mario Golf - Advance Tour [E]-thumb.png</thumbnail>
+		<fanart>./images/Mario Golf - Advance Tour [E]-fanart.jpg</fanart>
+		<manual>./manuals/Mario Golf - Advance Tour [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20040622T000000</releasedate>
+		<developer>Camelot Software</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Deportes / Golf</genre>
+		<players>1-4</players>
+		<md5>9964136d79b1d6560e1e87957a845f3a</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>9964136D79B1D6560E1E87957A845F3A</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033753" />
+	</game>
+	<game id="4026">
+		<path>./Spiderman - Mysterio_s Menace.gba</path>
+		<name>Spider-Man : Mysterio's Menace</name>
+		<desc>Ambientada en Nueva York, Spider-Man: Mysterio's Menace permite a los jugadores asumir el papel de Spider-Man mientras se enfrentan al supervillano Mysterio y sus ilusorios trucos para controlar Manhattan.  Spider-Man debe luchar contra una gran cantidad de siniestros conspiradores y artilugios de Mysterio para llegar al fondo de su trama y liberar a Nueva York del control de Mysterio.</desc>
+		<image>./images/Spiderman - Mysterio_s Menace-image.jpg</image>
+		<video>./videos/Spiderman - Mysterio_s Menace-video.mp4</video>
+		<marquee>./images/Spiderman - Mysterio_s Menace-marquee.png</marquee>
+		<thumbnail>./images/Spiderman - Mysterio_s Menace-thumb.png</thumbnail>
+		<fanart>./images/Spiderman - Mysterio_s Menace-fanart.jpg</fanart>
+		<manual>./manuals/Spiderman - Mysterio_s Menace-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>20010919T000000</releasedate>
+		<developer>Vicarious Visions</developer>
+		<publisher>Activision</publisher>
+		<genre>Plataforma</genre>
+		<family>Spider-Man</family>
+		<players>1</players>
+		<md5>4db1f63b11415bf7f9656ef840771666</md5>
+		<lang>en</lang>
+		<cheevosHash>4DB1F63B11415BF7F9656EF840771666</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033840" />
+	</game>
+	<game id="3860">
+		<path>./Kirby  Nightmare in Dreamland.gba</path>
+		<name>Kirby : Nightmare in Dream Land</name>
+		<desc>El Rey Dedede, el conocido enemigo de Kirby, vuelve a hacer de las suyas, robando la Star Rod que permite que los residentes de Dream Land puedan dormir a pierna suelta. Por ello, impulsado por el temor a una población de malhumorados e insomnes "no soñadores", Kirby se pone en camino para recuperar el Star Rod. Tendrá que conseguir todas y cada una de sus 24 habilidades, "absorbiéndolas" de sus enemigos. Kirby tiene un montón de recursos: puede saltar y flotar inflándose de aire, pero está prácticamente indefenso. Sin embargo, cuando absorbe un enemigo con sus poderosos pulmones, puede tragárselo entero y robarle sus habilidades.
+
+Entre el arsenal de habilidades que puede tomar prestadas encontrarás rayos láser, bumeranes, lanzallamas, clavos, paraguas... cualquier cosa que te puedas imaginar. Muchos se utilizan para poder esquivar espinosos obstáculos, por lo que tendrás que descubrir dónde tienes que usar cada uno de ellos. Y, por supuesto, algunas habilidades son en realidad más cómicas que útiles.</desc>
+		<image>./images/Kirby  Nightmare in Dreamland-image.jpg</image>
+		<video>./videos/Kirby  Nightmare in Dreamland-video.mp4</video>
+		<marquee>./images/Kirby  Nightmare in Dreamland-marquee.png</marquee>
+		<thumbnail>./images/Kirby  Nightmare in Dreamland-thumb.png</thumbnail>
+		<fanart>./images/Kirby  Nightmare in Dreamland-fanart.jpg</fanart>
+		<manual>./manuals/Kirby  Nightmare in Dreamland-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20021202T000000</releasedate>
+		<developer>HAL Laboratory</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Kirby</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20250629T210656</lastplayed>
+		<md5>927d68b2602aa57151269fdd6229eda2</md5>
+		<gametime>139</gametime>
+		<lang>en</lang>
+		<cheevosHash>927D68B2602AA57151269FDD6229EDA2</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033902" />
+	</game>
+	<game id="3951">
+		<path>./Crash Nitro Kart [E].gba</path>
+		<name>Crash Nitro Kart</name>
+		<desc>Este videojuego continua tiempo después de que Nitrous Oxide haya sido derrotado por el personaje que el jugador usó en Crash Team Racing, después Nitrous Oxide decidió aliarse con el emperador de su planeta, con el que la historia de esta entrega transcurre, después de la alianza de Oxide, la historia gira en torno al emperador del planeta de Nitrous Oxide, es decir, Velo XXVII el cual desafía a los terrícolas a una carrera de karts, el cual se ha declarado el corredor más rápido de toda la galaxia. Al traer a Crash y sus amigos al coliseo espacial exige a nuestros personajes que se enfrenten entre sí (en equipos) para hallar a un equipo que pueda desafiarlo. Finalmente añade que si un equipo gana, los devolverá a la tierra, pero que si él gana se apoderará de la Tierra y la destruirá. Así todos se incorporan a una batalla en contra de Velo y los clásicos rivales del juego tradicional pueden ser seleccionados.</desc>
+		<image>./images/Crash Nitro Kart [E]-image.jpg</image>
+		<video>./videos/Crash Nitro Kart [E]-video.mp4</video>
+		<marquee>./images/Crash Nitro Kart [E]-marquee.png</marquee>
+		<thumbnail>./images/Crash Nitro Kart [E]-thumb.png</thumbnail>
+		<fanart>./images/Crash Nitro Kart [E]-fanart.jpg</fanart>
+		<manual>./manuals/Crash Nitro Kart [E]-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>20031128T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Crash Bandicoot</family>
+		<players>1-4</players>
+		<md5>83c6fbf8243ce6767ff57015517ab1d2</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>83C6FBF8243CE6767FF57015517AB1D2</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T033936" />
+	</game>
+	<game id="4279">
+		<path>./Pac-Man.gba</path>
+		<name>Namco Museum</name>
+		<desc>Esta colección de títulos clásicos de arcade incluye:
+
+1. Dig Dug
+2. Galaga
+3. Galaxian
+4. Ms. Pac-Man (tanto en desplazamiento como en pantalla completa)
+5. Pole Position
+
+Para ciertos juegos, la configuración se puede modificar.</desc>
+		<image>./images/Pac-Man-image.jpg</image>
+		<video>./videos/Pac-Man-video.mp4</video>
+		<marquee>./images/Pac-Man-marquee.png</marquee>
+		<thumbnail>./images/Pac-Man-thumb.png</thumbnail>
+		<fanart>./images/Pac-Man-fanart.jpg</fanart>
+		<manual>./manuals/Pac-Man-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20010610T000000</releasedate>
+		<developer>Mass Media</developer>
+		<publisher>Infogrames</publisher>
+		<genre>Compilación</genre>
+		<family>Namco Museum</family>
+		<players>1</players>
+		<md5>60ac7a006e8a00581b832ceb8a000305</md5>
+		<lang>en</lang>
+		<cheevosHash>60AC7A006E8A00581B832CEB8A000305</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034044" />
+	</game>
+	<game id="84721">
+		<path>./Super Monkey Ball Jr [E].gba</path>
+		<name>Super Monkey Ball Jr.</name>
+		<desc>Basado en la serie Gamecube del mismo nombre, Super Monkey Ball Jr. te permite controlar las arenas de estilo 3D, cada una con un grado variable de dificultad y objetivos. Tu pequeño mono, dentro de una bola, confía en tu movimiento de la arena para llegar a los objetivos requeridos (recolectar objetos, llegar a la meta dentro de un cierto límite de tiempo, etc.).
+Además de la experiencia de rompecabezas para un solo jugador (que incluye más de 60 arenas), hasta cuatro personas pueden jugar una colección de minijuegos (que debes desbloquear en el juego para un solo jugador). Juegue a los bolos de mono (también conocidos como bolos de diez bolos), a la pelea de monos (saque la bola de mono de los otros 3 jugadores de la arena circular) o un desafío de mini golf de 18 hoyos.</desc>
+		<image>./images/Super Monkey Ball Jr [E]-image.jpg</image>
+		<video>./videos/Super Monkey Ball Jr [E]-video.mp4</video>
+		<marquee>./images/Super Monkey Ball Jr [E]-marquee.png</marquee>
+		<thumbnail>./images/Super Monkey Ball Jr [E]-thumb.png</thumbnail>
+		<fanart>./images/Super Monkey Ball Jr [E]-fanart.jpg</fanart>
+		<manual>./manuals/Super Monkey Ball Jr [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20030404T000000</releasedate>
+		<developer>Realism Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Acción / Laberinto</genre>
+		<players>1-4</players>
+		<md5>1e5a3679bb64a87ea2e23774a672ca7d</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>1E5A3679BB64A87EA2E23774A672CA7D</cheevosHash>
+		<cheevosId>2587</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034108" />
+	</game>
+	<game id="4058">
+		<path>./Jurassic Park 3 - DNA Factor [E].gba</path>
+		<name>Jurassic Park III : The DNA Factor</name>
+		<desc>Jurassic Park III: The DNA Factor recrea el mundo de Jurassic Park y lleva a los jugadores a una aventura prehistórica interactiva. El juego es una mezcla divertida y única de fases de aventura de desplazamiento horizontal e intensos puzzles. Jurassic Park III: The DNA Factor incluye más de 10 especies de dinosaurios y 12 enormes niveles para explorar.</desc>
+		<image>./images/Jurassic Park 3 - DNA Factor [E]-image.jpg</image>
+		<video>./videos/Jurassic Park 3 - DNA Factor [E]-video.mp4</video>
+		<marquee>./images/Jurassic Park 3 - DNA Factor [E]-marquee.png</marquee>
+		<thumbnail>./images/Jurassic Park 3 - DNA Factor [E]-thumb.png</thumbnail>
+		<fanart>./images/Jurassic Park 3 - DNA Factor [E]-fanart.jpg</fanart>
+		<manual>./manuals/Jurassic Park 3 - DNA Factor [E]-manual.pdf</manual>
+		<rating>0.5</rating>
+		<releasedate>20010928T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Konami</publisher>
+		<genre>Plataforma</genre>
+		<family>Jurassic Park</family>
+		<players>1</players>
+		<md5>534b46bba804c9a81e9c20472c292e87</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>534B46BBA804C9A81E9C20472C292E87</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034131" />
+	</game>
+	<game id="4072">
+		<path>./The King Of Fighters EX - Neo Blood.GBA</path>
+		<name>The King of Fighters EX : Neo Blood</name>
+		<desc>Un anfitrión desconocido ha enviado invitaciones para el Torneo King of Fighters a los mejores luchadores del mundo. A pesar de las sospechas de un plan malvado, los luchadores están listos para entrar en la arena para determinar quién será el verdadero King of Fighters.</desc>
+		<image>./images/The King Of Fighters EX - Neo Blood-image.jpg</image>
+		<video>./videos/The King Of Fighters EX - Neo Blood-video.mp4</video>
+		<marquee>./images/The King Of Fighters EX - Neo Blood-marquee.png</marquee>
+		<thumbnail>./images/The King Of Fighters EX - Neo Blood-thumb.png</thumbnail>
+		<fanart>./images/The King Of Fighters EX - Neo Blood-fanart.jpg</fanart>
+		<manual>./manuals/The King Of Fighters EX - Neo Blood-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20021105T000000</releasedate>
+		<developer>Artoon</developer>
+		<publisher>Sammy</publisher>
+		<genre>Lucha / 2D</genre>
+		<family>The King of Fighters</family>
+		<players>1-2</players>
+		<md5>e23c5ecf5c65e9f24737088b338032a7</md5>
+		<lang>en</lang>
+		<cheevosHash>E23C5ECF5C65E9F24737088B338032A7</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034212" />
+	</game>
+	<game id="3831">
+		<path>./Donkey Kong Country 1  [E].gba</path>
+		<name>Donkey Kong Country</name>
+		<desc>King K. Rool ha robado el alijo de plátano de Donkey Kong, y Donkey Kong necesita tu ayuda para recuperarlos. En busca de K. Rool, la horda del Kremling impide tu progreso. Los Kremlings, criaturas parecidas a cocodrilos, incluyen Kritters (sucumben a un simple salto en la cabeza), Krushas (son prácticamente indestructibles) y otros. También hay otros enemigos que bloquean tu camino, como castores, serpientes, buitres. Liderándolos jefes cobardes, incluidos Very Gnawty, Necky, Bumble B y Dumb Drum, y todos bloquean el camino con su propia mezcla especial de villanía. Donkey Kong se une a Diddy Kong: estos dos primates difieren significativamente.</desc>
+		<image>./images/Donkey Kong Country 1  [E]-image.jpg</image>
+		<video>./videos/Donkey Kong Country 1  [E]-video.mp4</video>
+		<marquee>./images/Donkey Kong Country 1  [E]-marquee.png</marquee>
+		<thumbnail>./images/Donkey Kong Country 1  [E]-thumb.png</thumbnail>
+		<fanart>./images/Donkey Kong Country 1  [E]-fanart.jpg</fanart>
+		<manual>./manuals/Donkey Kong Country 1  [E]-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20030609T000000</releasedate>
+		<developer>Rareware</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Donkey Kong</family>
+		<players>1-2</players>
+		<md5>c1fb9badf816b6d7836f4990f8119815</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>C1FB9BADF816B6D7836F4990F8119815</cheevosHash>
+		<cheevosId>750</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034245" />
+	</game>
+	<game id="3859">
+		<path>./Spiderman 3 [E].gba</path>
+		<name>Spider-Man 3</name>
+		<desc>La trama del juego se expande en la película al incluir personajes y elementos adicionales de los cómics de Spider-Man y el Universo Marvel. Dependiendo de la plataforma, aparecen diferentes villanos de los cómics, pero todas las versiones del juego presentan a los villanos principales de la película: Venom, New Goblin y Sandman.</desc>
+		<image>./images/Spiderman 3 [E]-image.jpg</image>
+		<video>./videos/Spiderman 3 [E]-video.mp4</video>
+		<marquee>./images/Spiderman 3 [E]-marquee.png</marquee>
+		<thumbnail>./images/Spiderman 3 [E]-thumb.png</thumbnail>
+		<fanart>./images/Spiderman 3 [E]-fanart.jpg</fanart>
+		<manual>./manuals/Spiderman 3 [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20070504T000000</releasedate>
+		<developer>Vicarious Visions</developer>
+		<publisher>Activision</publisher>
+		<genre>Plataforma</genre>
+		<family>Spider-Man</family>
+		<players>1</players>
+		<md5>8557791a1f72183a1ab451df4ad032b9</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>8557791A1F72183A1AB451DF4AD032B9</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034255" />
+	</game>
+	<game id="3764">
+		<path>./Need for Speed Underground 2 [E].gba</path>
+		<name>Need for Speed : Underground 2</name>
+		<desc>La popular franquicia Need For Speed ​Underground ​se adaptó para sistemas con diferentes capacidades. Conduces por una ciudad dividida en 5 áreas distintas. Al igual que con las otras versiones, el objetivo es conducir lo suficientemente bien como para aumentar tu reputación. En esta versión se prescribe la ruta, sin la exploración de los otros sistemas. Los coches disponibles incluyen máquinas de Volkswagen, Mitsubishi y Toyota. Hay menos actualizaciones en esta versión, aunque la apariencia y el manejo de tu automóvil aún puede variar. La historia en esta versión sigue un camino predefinido.</desc>
+		<image>./images/Need for Speed Underground 2 [E]-image.jpg</image>
+		<video>./videos/Need for Speed Underground 2 [E]-video.mp4</video>
+		<marquee>./images/Need for Speed Underground 2 [E]-marquee.png</marquee>
+		<thumbnail>./images/Need for Speed Underground 2 [E]-thumb.png</thumbnail>
+		<fanart>./images/Need for Speed Underground 2 [E]-fanart.jpg</fanart>
+		<manual>./manuals/Need for Speed Underground 2 [E]-manual.pdf</manual>
+		<rating>0.55</rating>
+		<releasedate>20041115T000000</releasedate>
+		<developer>Pocketeers</developer>
+		<publisher>EA Games</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Need for Speed</family>
+		<players>1-2</players>
+		<md5>b5509a24acd58ddcb3d2e251a074f494</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>B5509A24ACD58DDCB3D2E251A074F494</cheevosHash>
+		<cheevosId>8644</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034314" />
+	</game>
+	<game id="3822">
+		<path>./Kirby &amp; The Amazing Mirror [E].gba</path>
+		<name>Kirby &amp; the Amazing Mirror</name>
+		<desc>¡Mirror World ha sido invadido por una sombra malvada, y Kirby tiene que salvar el día! ¡Afortunadamente, no tendrá que hacerlo solo! ¡Ha sido dividido en cuatro Kirby de diferentes colores, y con su teléfono celular de confianza, puede llamar a sus clones de colores para echar una mano!</desc>
+		<image>./images/Kirby &amp; The Amazing Mirror [E]-image.jpg</image>
+		<video>./videos/Kirby &amp; The Amazing Mirror [E]-video.mp4</video>
+		<marquee>./images/Kirby &amp; The Amazing Mirror [E]-marquee.png</marquee>
+		<thumbnail>./images/Kirby &amp; The Amazing Mirror [E]-thumb.png</thumbnail>
+		<fanart>./images/Kirby &amp; The Amazing Mirror [E]-fanart.jpg</fanart>
+		<manual>./manuals/Kirby &amp; The Amazing Mirror [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20040702T000000</releasedate>
+		<developer>Flagship</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<family>Kirby</family>
+		<players>1-4</players>
+		<md5>1c759edf84a20174989588664bbbec55</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>1C759EDF84A20174989588664BBBEC55</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034349" />
+	</game>
+	<game id="4156">
+		<path>./Donald Duck Advance [E].gba</path>
+		<name>Donald Duck Advance</name>
+		<desc>Busca en los confines del mundo para encontrar y derrotar a Merlock, rescatar a Daisy y aprovechar las esferas de energía necesarias para activar la máquina del tiempo de Gyro. * Evita que el más charlatán de todos los héroes pierda la calma y explote en un frenesí irrisorio * Domina el juego lleno de acción a través de 18 niveles trepidantes * Juega un juego que simula una caricatura con gráficos vívidos, personajes extravagantes y efectos de sonido extravagantes</desc>
+		<image>./images/Donald Duck Advance [E]-image.jpg</image>
+		<video>./videos/Donald Duck Advance [E]-video.mp4</video>
+		<marquee>./images/Donald Duck Advance [E]-marquee.png</marquee>
+		<thumbnail>./images/Donald Duck Advance [E]-thumb.png</thumbnail>
+		<fanart>./images/Donald Duck Advance [E]-fanart.jpg</fanart>
+		<manual>./manuals/Donald Duck Advance [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20011221T000000</releasedate>
+		<developer>Ubisoft</developer>
+		<publisher>Ubisoft</publisher>
+		<genre>Plataforma</genre>
+		<family>Donald Duck</family>
+		<players>1</players>
+		<playcount>1</playcount>
+		<lastplayed>20250824T112700</lastplayed>
+		<md5>028807ea1e01c6645d38e228f6915a31</md5>
+		<gametime>82</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>028807EA1E01C6645D38E228F6915A31</cheevosHash>
+		<cheevosId>6289</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034415" />
+	</game>
+	<game id="3972">
+		<path>./Need for Speed Carbon - Own The City [E].gba</path>
+		<name>Need for Speed Carbon : Own the City</name>
+		<desc>Need for Speed Carbon te trae la siguiente generación de juegos de carreras en la que demuestras tus habilidades de conducción en peligrosas carreteras de montaña. Lo que comienza en la ciudad se traslada a los cañones a medida que Need for Speed Carbon te sumerge en la más peligrosa y excitante forma de competición en carreras callejeras. Tú y tu equipo deberéis correr en una guerra a todo o nada arriesgando para adelantar a los rivales.</desc>
+		<image>./images/Need for Speed Carbon - Own The City [E]-image.jpg</image>
+		<video>./videos/Need for Speed Carbon - Own The City [E]-video.mp4</video>
+		<marquee>./images/Need for Speed Carbon - Own The City [E]-marquee.png</marquee>
+		<thumbnail>./images/Need for Speed Carbon - Own The City [E]-thumb.png</thumbnail>
+		<fanart>./images/Need for Speed Carbon - Own The City [E]-fanart.jpg</fanart>
+		<manual>./manuals/Need for Speed Carbon - Own The City [E]-manual.pdf</manual>
+		<rating>0.5</rating>
+		<releasedate>20061031T000000</releasedate>
+		<developer>EA Canada</developer>
+		<publisher>EA Games</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Need for Speed</family>
+		<players>1</players>
+		<md5>f6670d280e7b6dc85e6c20b89ef51691</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>F6670D280E7B6DC85E6C20B89EF51691</cheevosHash>
+		<cheevosId>11777</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034450" />
+	</game>
+	<game id="84714">
+		<path>./Super Mario Advance 3 - Yoshi_s Island [E].gba</path>
+		<name>Yoshi's Island: Super Mario Advance 3</name>
+		<desc>Da una vuelta por la isla de Yoshi.
+Cuidar a un recién nacido llorón es tan divertido como un resfriado en la cabeza el primer día de vacaciones de verano. Pero cuando Baby Mario cae del cielo, los Yoshis aprovechan la oportunidad para hacer mucho más que cambiar pañales.
+Yoshis, de gran corazón, promete reunir al bebé Mario con su hermano gemelo en el otro extremo de la isla. No será fácil, pero los Yoshis están decididos a enfrentarse a un Magikoopa entrometido y a todo su elenco de subordinados solapados.
+El brillante diseñador de juegos Shigeru Miyamoto ha llenado las junglas, cuevas y picos nevados de la isla con una sorprendente sorpresa tras otra. Salas ocultas, pasadizos secretos, encantadores minijuegos, jefes dementes y nuevos amigos esperan tu descubrimiento.
+Claro, Yoshi se ve lindo, pero tiene una potencia de fuego bastante sorprendente. Puede saltar, flotar, pisotear, golpear el suelo y sorber a los enemigos. Lo mejor de todo es que puede lanzar huevos. Diablos, Mario incluso llega a presto-chango en el superrápido Superstar Mario, mientras que Yoshi se transforma en un submarino de juguete que dispara pequeños torpedos.</desc>
+		<image>./images/Super Mario Advance 3 - Yoshi_s Island [E]-image.jpg</image>
+		<video>./videos/Super Mario Advance 3 - Yoshi_s Island [E]-video.mp4</video>
+		<marquee>./images/Super Mario Advance 3 - Yoshi_s Island [E]-marquee.png</marquee>
+		<thumbnail>./images/Super Mario Advance 3 - Yoshi_s Island [E]-thumb.png</thumbnail>
+		<fanart>./images/Super Mario Advance 3 - Yoshi_s Island [E]-fanart.jpg</fanart>
+		<manual>./manuals/Super Mario Advance 3 - Yoshi_s Island [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20021011T000000</releasedate>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataforma</genre>
+		<players>1</players>
+		<md5>5a0bd0ec784823f2c45fdaa5dd914bea</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>5A0BD0EC784823F2C45FDAA5DD914BEA</cheevosHash>
+		<cheevosId>5234</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034518" />
+	</game>
+	<game id="3855">
+		<path>./Marvel - Ultimate Alliance.GBA</path>
+		<name>Marvel : Ultimate Alliance</name>
+		<desc>La versión portátil de Marvel Ultimate Alliance, al igual que sus homólogos de consola, tiene al jugador tomando el control de uno de una selección de superhéroes de Marvel y luchando a través de ubicaciones y enemigos del universo Marvel. Los personajes jugables seleccionables son: Spider-Man, Blade, Elektra, Thor, Wolverine, Capitán América, Deadpool y Iceman. Ms. Marvel y Thing también están disponibles como personajes desbloqueables.
+
+El juego se desarrolla como Final Fight, donde el jugador camina de izquierda a derecha con la capacidad de moverse en el eje z y golpear y patear oleada tras oleada de enemigos, incluido el jefe ocasional.</desc>
+		<image>./images/Marvel - Ultimate Alliance-image.jpg</image>
+		<video>./videos/Marvel - Ultimate Alliance-video.mp4</video>
+		<marquee>./images/Marvel - Ultimate Alliance-marquee.png</marquee>
+		<thumbnail>./images/Marvel - Ultimate Alliance-thumb.png</thumbnail>
+		<fanart>./images/Marvel - Ultimate Alliance-fanart.jpg</fanart>
+		<manual>./manuals/Marvel - Ultimate Alliance-manual.pdf</manual>
+		<rating>0.45</rating>
+		<releasedate>20061024T000000</releasedate>
+		<developer>Barking Lizards</developer>
+		<publisher>Activision</publisher>
+		<genre>Beat'em Up</genre>
+		<family>Marvel</family>
+		<players>1</players>
+		<md5>d64c95901c720f6dbf7b6dab929e617f</md5>
+		<lang>en</lang>
+		<cheevosHash>D64C95901C720F6DBF7B6DAB929E617F</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034530" />
+	</game>
+	<game id="84969">
+		<path>./X-Men - The Official Game [E].gba</path>
+		<name>X-Men : The Official Game</name>
+		<desc>Master the power of the X-Men! Become Wolverine, Nightcrawler, Iceman or Colossus and unleash their skills as you battle through events leading up to the feature film 'X-Men: The Last Stand'.</desc>
+		<image>./images/X-Men - The Official Game [E]-image.jpg</image>
+		<video>./videos/X-Men - The Official Game [E]-video.mp4</video>
+		<marquee>./images/X-Men - The Official Game [E]-marquee.png</marquee>
+		<thumbnail>./images/X-Men - The Official Game [E]-thumb.png</thumbnail>
+		<fanart>./images/X-Men - The Official Game [E]-fanart.jpg</fanart>
+		<manual>./manuals/X-Men - The Official Game [E]-manual.pdf</manual>
+		<rating>0.35</rating>
+		<releasedate>20060519T000000</releasedate>
+		<developer>Wayforward</developer>
+		<publisher>Activision</publisher>
+		<genre>Plataforma</genre>
+		<family>X-Men</family>
+		<players>1</players>
+		<md5>d20a8685f12452c1699012e2cf1d9b79</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>D20A8685F12452C1699012E2CF1D9B79</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034548" />
+	</game>
+	<game id="3843">
+		<path>./Sonic Advance 3.gba</path>
+		<name>Sonic Advance 3</name>
+		<desc>Eggman ha dividido el mundo en siete partes, ahora el jugador debe encontrar las siete Esmeraldas del Caos para restaurar el mundo.
+
+Sonic Advance 3 es un juego de Sonic con un giro: el jugador puede jugar con un amigo en modo cooperativo o en uno de los muchos modos multijugador, como la carrera de anillo. El juego contiene características de Sonic Advance y Sonic Advance 2, pero con más opciones como elegir entre 2 personajes en el modo historia (un personaje principal y uno siguiente).</desc>
+		<image>./images/Sonic Advance 3-image.jpg</image>
+		<video>./videos/Sonic Advance 3-video.mp4</video>
+		<marquee>./images/Sonic Advance 3-marquee.png</marquee>
+		<thumbnail>./images/Sonic Advance 3-thumb.png</thumbnail>
+		<fanart>./images/Sonic Advance 3-fanart.jpg</fanart>
+		<manual>./manuals/Sonic Advance 3-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20040607T000000</releasedate>
+		<developer>Sonic Team</developer>
+		<publisher>THQ</publisher>
+		<genre>Plataforma</genre>
+		<family>Sonic</family>
+		<players>1</players>
+		<md5>e0533faf6aa36e3111669574f1c5df92</md5>
+		<lang>en</lang>
+		<cheevosHash>E0533FAF6AA36E3111669574F1C5DF92</cheevosHash>
+		<cheevosId>794</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034604" />
+	</game>
+	<game id="83829">
+		<path>./Harry Potter I - Piedra Filosofal [E].gba</path>
+		<name>Harry Potter and the Philosopher's Stone</name>
+		<desc>The first Harry Potter game for the Game Boy Advance is an action adventure that lets you play as Harry in his first year at Hogwarts School of Witchcraft and Wizardry, following the story of the book and the movie.
+
+You control Harry from an overhead view and must complete several tasks. These range from mundane class assignments like collecting ingredients for a potion to facing off against a giant troll. To master these challenges, Harry can learn five spells that allow him to push back opponents, flip switches, open doors, levitate objects and more. If Harry is hurt, he can find and eat Bertie Bott's Every Flavor Beans to regain health. By performing admirably in learning spells and completing missions, Harry can gain extra House Points so that Gryffindor might win the House Cup. If he misbehaves by attacking other students, or being caught wandering the halls at night, points will be deducted, however.
+As seeker for the Gryffindor team, Harry must also compete in Quidditch matches. The game has a special mode for Quidditch and other events where Harry might have to mount his broom.</desc>
+		<image>./images/Harry Potter I - Piedra Filosofal [E]-image.jpg</image>
+		<video>./videos/Harry Potter I - Piedra Filosofal [E]-video.mp4</video>
+		<marquee>./images/Harry Potter I - Piedra Filosofal [E]-marquee.png</marquee>
+		<thumbnail>./images/Harry Potter I - Piedra Filosofal [E]-thumb.png</thumbnail>
+		<fanart>./images/Harry Potter I - Piedra Filosofal [E]-fanart.jpg</fanart>
+		<manual>./manuals/Harry Potter I - Piedra Filosofal [E]-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>20011123T000000</releasedate>
+		<developer>Griptonite Games</developer>
+		<publisher>EA Games</publisher>
+		<genre>Aventura</genre>
+		<family>Harry Potter</family>
+		<players>1</players>
+		<md5>4eaac54bc741daae77975b004376174f</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>4EAAC54BC741DAAE77975B004376174F</cheevosHash>
+		<cheevosId>4201</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034633" />
+	</game>
+	<game id="3982">
+		<path>./Justice League - Injustice For All [E].gba</path>
+		<name>Justice League : Injustice for All</name>
+		<desc>Liga de la Justicia: Injustice for All demuestra que cuando una catástrofe global golpea y el mundo está en peligro, la Liga de la Justicia, los superhéroes más grandes de todos los tiempos, son llamados para salvar el día. Luchando por la verdad, la justicia y la libertad, Superman, Batman, Wonder Woman, The Flash, Green Lantern, Hawkgirl y Martian Manhunter se han unido para luchar por el bien común contra la Liga de la Injusticia: El Guasón, Lex Luthor, Mongul, Cheetah, Solomon Grundy, The Shade, Star Sapphire, Copperhead, Gorilla Grodd, Felix Faust y The Manhunter Robots.</desc>
+		<image>./images/Justice League - Injustice For All [E]-image.jpg</image>
+		<video>./videos/Justice League - Injustice For All [E]-video.mp4</video>
+		<marquee>./images/Justice League - Injustice For All [E]-marquee.png</marquee>
+		<thumbnail>./images/Justice League - Injustice For All [E]-thumb.png</thumbnail>
+		<fanart>./images/Justice League - Injustice For All [E]-fanart.jpg</fanart>
+		<manual>./manuals/Justice League - Injustice For All [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20011214T000000</releasedate>
+		<developer>Saffire</developer>
+		<publisher>Midway</publisher>
+		<genre>Plataforma / Combate con desplazamiento</genre>
+		<players>1</players>
+		<md5>8d2f6a78e9cf3210ae22c5f111624e55</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>8D2F6A78E9CF3210AE22C5F111624E55</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034648" />
+	</game>
+	<game id="4020">
+		<path>./Naruto- Ninja council 2 [E].gba</path>
+		<name>Naruto : Ninja Council 2</name>
+		<desc>Juego de acción, basado en el manga Shonen Jump. Esta secuela del primer juego de Naruto en GBA (el segundo juego fue una simulación / aventura muy diferente) tiene tres veces la cantidad de etapas y personajes el doble de tamaño. La acción es más ágil y dinámica. Los jugadores pueden transformarse en Naruto, Sasuke y Sakura y usar sus habilidades para derrotar las etapas de desplazamiento. El juego también utiliza el cable de enlace para un modo cooperativo de dos jugadores y para un modo de batalla de cuatro jugadores.</desc>
+		<image>./images/Naruto- Ninja council 2 [E]-image.jpg</image>
+		<video>./videos/Naruto- Ninja council 2 [E]-video.mp4</video>
+		<marquee>./images/Naruto- Ninja council 2 [E]-marquee.png</marquee>
+		<thumbnail>./images/Naruto- Ninja council 2 [E]-thumb.png</thumbnail>
+		<fanart>./images/Naruto- Ninja council 2 [E]-fanart.jpg</fanart>
+		<manual>./manuals/Naruto- Ninja council 2 [E]-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20061004T000000</releasedate>
+		<developer>Aspect</developer>
+		<publisher>D3Publisher</publisher>
+		<genre>Lucha</genre>
+		<family>Naruto</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20241016T230845</lastplayed>
+		<md5>03b8022d7679e4de44c23f02c1bb0479</md5>
+		<gametime>145</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>03B8022D7679E4DE44C23F02C1BB0479</cheevosHash>
+		<scrap name="ScreenScraper" date="20240424T034704" />
+	</game>
+	<game id="4065">
+		<path>./Fifa Word Cup Germany 2006 [E].gba</path>
+		<name>FIFA World Cup : Germany 2006</name>
+		<desc>¡FIFA Soccer 2006 te permite convertirte en jugador de fútbol o dirigir un equipo hasta su destino! Sal al campo mientras juegas una experiencia de fútbol completa, auténtica e inteligente. Reúna al equipo cuando el juego se ponga difícil y asegúrese de que la química de su equipo mantenga a los equipos en el juego.</desc>
+		<image>./images/Fifa Word Cup Germany 2006 [E]-image.jpg</image>
+		<video>./videos/Fifa Word Cup Germany 2006 [E]-video.mp4</video>
+		<marquee>./images/Fifa Word Cup Germany 2006 [E]-marquee.png</marquee>
+		<thumbnail>./images/Fifa Word Cup Germany 2006 [E]-thumb.png</thumbnail>
+		<fanart>./images/Fifa Word Cup Germany 2006 [E]-fanart.jpg</fanart>
+		<manual>./manuals/Fifa Word Cup Germany 2006 [E]-manual.pdf</manual>
+		<rating>0.55</rating>
+		<releasedate>20060424T000000</releasedate>
+		<developer>EA Sports</developer>
+		<publisher>EA Sports</publisher>
+		<genre>Deportes / Fútbol</genre>
+		<family>FIFA</family>
+		<players>1-2</players>
+		<playcount>1</playcount>
+		<lastplayed>20250629T210416</lastplayed>
+		<md5>bb87013ec30bebf3dd7cb07ab6786262</md5>
+		<gametime>82</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>BB87013EC30BEBF3DD7CB07AB6786262</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T221915" />
+	</game>
+	<game>
+		<path>./Kirby Star Fountain of Dream [J].gba</path>
+		<name>Kirby Star Fountain of Dream [J]</name>
+		<md5>e1e58843fe268cabd2cd3e914f55f87c</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<cheevosHash>E1E58843FE268CABD2CD3E914F55F87C</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T221917" />
+	</game>
+	<game id="4464">
+		<path>./Driven [E].gba</path>
+		<name>Driven</name>
+		<desc>Driven es juego de carreras de F1 con vista superior qué combina aspectos realísticos del deporte con algunos elementos extravagantes inspirados en el film. En el modo historia del juego, tu asumes los roles alternantes de Joe Tanto y Jimmy Blu con la meta de completar 12 objetivos tomados de la película.</desc>
+		<image>./images/Driven [E]-image.png</image>
+		<video>./videos/Driven [E]-video.mp4</video>
+		<marquee>./images/Driven [E]-marquee.png</marquee>
+		<thumbnail>./images/Driven [E]-thumb.png</thumbnail>
+		<fanart>./images/Driven [E]-fanart.jpg</fanart>
+		<rating>0.85</rating>
+		<releasedate>20011128T000000</releasedate>
+		<developer>Crawfish Interactive</developer>
+		<publisher>Bam Entertainment</publisher>
+		<genre>Carreras, Conducción</genre>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20250629T210233</lastplayed>
+		<md5>16a70f60c42453f53f79e82f06ce82b0</md5>
+		<gametime>94</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>16A70F60C42453F53F79E82F06CE82B0</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T221924" />
+	</game>
+	<game id="3882">
+		<path>./Crash Bandicoot - The Huge Adventure.GBA</path>
+		<name>Crash Bandicoot : The Huge Adventure</name>
+		<desc>Cansado de batallar interminablemente con bandicoots entrometidos, el infame Dr. Neo Cortex encoge la Tierra entera, y Crash y Coco junto con ella, al tamaño de un fruto wumpa. Afortunadamente, Coco inventa una máquina para revertir los efectos, pero necesita cristales de todo el mundo para poder hacerlo. Crash debe recuperar los cristales para ayudar a devolver el planeta entero a su estado natural. Experimenta la mayor aventura de Crash hasta ahora, con modos de juego que van desde el desplazamiento lateral a niveles de persecución en 3D hasta secuencias de combate aéreo estilo "dogfight". Ábrete camino a través de más de 20 enormes niveles y seis escenarios únicos para derrotar a Cortex y salvar el mundo.</desc>
+		<image>./images/Crash Bandicoot - The Huge Adventure-image.png</image>
+		<video>./videos/Crash Bandicoot - The Huge Adventure-video.mp4</video>
+		<marquee>./images/Crash Bandicoot - The Huge Adventure-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot - The Huge Adventure-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot - The Huge Adventure-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot - The Huge Adventure-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20020225T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Disparos</genre>
+		<family>Crash Bandicoot</family>
+		<players>1</players>
+		<playcount>1</playcount>
+		<lastplayed>20240423T215705</lastplayed>
+		<md5>32d74527bfe723470c2c5406c325fb59</md5>
+		<gametime>105</gametime>
+		<lang>en</lang>
+		<cheevosHash>32D74527BFE723470C2C5406C325FB59</cheevosHash>
+		<cheevosId>526</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T221931" />
+	</game>
+	<game id="84439">
+		<path>./Prince of Persia - The Sands of Time [E].gba</path>
+		<name>Prince of Persia: The Sands of Time</name>
+		<desc>Prince of Persia: The Sands of Time es un juego de plataformas en 3D que se centra en las acrobacias y la agilidad. Durante gran parte del juego, el jugador debe intentar atravesar el palacio corriendo a través de las paredes, ascendiendo o descendiendo abismos, saltando hacia adelante y hacia atrás entre las paredes, evitando trampas, escalando estructuras y saltando de plataforma en plataforma o realizando otros tipos de movimientos en el momento oportuno. Tendrás que darle también a la cabeza resolviendo acertijos y usando los objetos que te encuentres para conseguir progresar.</desc>
+		<image>./images/Prince of Persia - The Sands of Time [E]-image.jpg</image>
+		<video>./videos/Prince of Persia - The Sands of Time [E]-video.mp4</video>
+		<marquee>./images/Prince of Persia - The Sands of Time [E]-marquee.png</marquee>
+		<thumbnail>./images/Prince of Persia - The Sands of Time [E]-thumb.png</thumbnail>
+		<fanart>./images/Prince of Persia - The Sands of Time [E]-fanart.jpg</fanart>
+		<manual>./manuals/Prince of Persia - The Sands of Time [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20031114T000000</releasedate>
+		<developer>Ubisoft</developer>
+		<publisher>Ubisoft</publisher>
+		<genre>Plataformas</genre>
+		<family>Prince of Persia</family>
+		<players>1</players>
+		<md5>02ac5505ff0db2206b859e2c5f912b6f</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>02AC5505FF0DB2206B859E2C5F912B6F</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T221936" />
+	</game>
+	<game id="84820">
+		<path>./Los Sims 2 [E].gba</path>
+		<name>The Sims 2</name>
+		<desc>En Los Sims 2 puedes controlar a tus Sims a lo largo de toda su vida. Gracias al sistema genético, los Sims transmiten su ADN de generación en generación. Cada decisión que tomas tiene un impacto significativo y dramático en su destino. Ahora depende de ti guiarlos desde la cuna hasta la tumba, cumplir sus sueños y llevarlos al límite.</desc>
+		<image>./images/Los Sims 2 [E]-image.jpg</image>
+		<video>./videos/Los Sims 2 [E]-video.mp4</video>
+		<marquee>./images/Los Sims 2 [E]-marquee.png</marquee>
+		<thumbnail>./images/Los Sims 2 [E]-thumb.png</thumbnail>
+		<fanart>./images/Los Sims 2 [E]-fanart.jpg</fanart>
+		<manual>./manuals/Los Sims 2 [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20051104T000000</releasedate>
+		<developer>Amaze Entertainment</developer>
+		<publisher>Electronic Arts</publisher>
+		<genre>Simulación / Vida</genre>
+		<family>The Sims</family>
+		<players>1</players>
+		<playcount>1</playcount>
+		<lastplayed>20240720T143107</lastplayed>
+		<md5>51455002b0daa27de8eaa5d9ad1afd6f</md5>
+		<gametime>528</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>51455002B0DAA27DE8EAA5D9AD1AFD6F</cheevosHash>
+		<cheevosId>5854</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T221948" />
+	</game>
+	<game id="83080">
+		<path>./Dr. Mario &amp; Puzzle League.GBA</path>
+		<name>2 Games In One! - Dr. Mario + Puzzle League</name>
+		<desc>¿Dos apasionantes juegos de puzles en un sólo cartucho? ¡Justo lo que nos recetó el doctor! En Dr. Mario tendrás que protegerte de una terrible invasión vírica a base de cápsulas vitamínicas. Haz coincidir los colores de las cápsulas con los de las bacterias en filas horizontales o verticales y los bacilos desaparecerán. Juega contra la consola o contra un amigo, pero sea como sea, no dejes que los virus te ganen la partida. En Puzzle League tendrás que deshacerte de bloques antes de que éstos llenen la pantalla haciendo cadenas de tres o más bloques del mismo color. Un enorme abanico de variaciones sobre este tema, además de un montón de características personalizables prometen un puzle casi hecho a medida para ti. Y con sus infinitas posibilidades, ¡la diversión nunca acaba!</desc>
+		<image>./images/Dr. Mario &amp; Puzzle League-image.png</image>
+		<video>./videos/Dr. Mario &amp; Puzzle League-video.mp4</video>
+		<marquee>./images/Dr. Mario &amp; Puzzle League-marquee.png</marquee>
+		<thumbnail>./images/Dr. Mario &amp; Puzzle League-thumb.png</thumbnail>
+		<manual>./manuals/Dr. Mario &amp; Puzzle League-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>20051128T000000</releasedate>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<family>Dr. Mario</family>
+		<players>1-2</players>
+		<md5>279297081bab92bdc469f3b9127ab4fc</md5>
+		<lang>en</lang>
+		<cheevosHash>279297081BAB92BDC469F3B9127AB4FC</cheevosHash>
+		<cheevosId>4970</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T221950" />
+	</game>
+	<game id="3945">
+		<path>./Digimon - Battle Spirit [E].gba</path>
+		<name>Digimon : Battle Spirit</name>
+		<desc>Este es un juego de lucha de plataformas basado en la serie manga / animé de Digimon. Puedes luchar contra la IA de la computadora o en el modo de dos jugadores. Hay siete digimons para elegir como personajes jugables; Todos son personajes populares de digimon de la serie original, cada uno asociado con un domador humano. Las batallas tienen lugar en un sistema de plataforma. Puedes moverte libremente, saltar y realizar una variedad de ataques cuerpo a cuerpo y de largo alcance. Los opositores también pueden infligirse enfermedades de estado entre sí. En cada lugar hay eventos aleatorios que influyen en el desempeño de los combatientes.</desc>
+		<image>./images/Digimon - Battle Spirit [E]-image.png</image>
+		<video>./videos/Digimon - Battle Spirit [E]-video.mp4</video>
+		<marquee>./images/Digimon - Battle Spirit [E]-marquee.png</marquee>
+		<thumbnail>./images/Digimon - Battle Spirit [E]-thumb.png</thumbnail>
+		<fanart>./images/Digimon - Battle Spirit [E]-fanart.jpg</fanart>
+		<manual>./manuals/Digimon - Battle Spirit [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20030905T000000</releasedate>
+		<developer>Dimps</developer>
+		<publisher>Bandai</publisher>
+		<genre>Plataformas / Luchador con desplazamiento</genre>
+		<family>Digimon</family>
+		<players>1-2</players>
+		<md5>23a85707e6b7bb14d559f207824b2389</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>23A85707E6B7BB14D559F207824B2389</cheevosHash>
+		<cheevosId>5030</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T221957" />
+	</game>
+	<game id="4019">
+		<path>./Digimon - Battle Spirit 2 [E].gba</path>
+		<name>Digimon : Battle Spirit 2</name>
+		<desc>Digimon BattleSpirit 2 incluye toda la diversión de lucha clásica del Digimon BattleSpirit original con toneladas de nuevas y emocionantes características, Kerpymon ha creado el caos en otro maravilloso mundo digital, ¿Podrás vencer el poder de Kerpymon y restaurar la paz?</desc>
+		<image>./images/Digimon - Battle Spirit 2 [E]-image.png</image>
+		<video>./videos/Digimon - Battle Spirit 2 [E]-video.mp4</video>
+		<marquee>./images/Digimon - Battle Spirit 2 [E]-marquee.png</marquee>
+		<thumbnail>./images/Digimon - Battle Spirit 2 [E]-thumb.png</thumbnail>
+		<rating>0.65</rating>
+		<releasedate>20040827T000000</releasedate>
+		<developer>Dimps</developer>
+		<publisher>Bandai</publisher>
+		<genre>Plataformas / Luchador con desplazamiento</genre>
+		<family>Digimon</family>
+		<players>1-2</players>
+		<md5>db4a8ed843dfb471622f37a8efb35111</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>DB4A8ED843DFB471622F37A8EFB35111</cheevosHash>
+		<cheevosId>5491</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222007" />
+	</game>
+	<game id="3948">
+		<path>./The King Of Fighters EX 2 - Howling Blood.GBA</path>
+		<name>The King of Fighters EX 2 : Howling Blood</name>
+		<desc>Al igual que los juegos de la saga, las peleas se desarrollan de peleas en equipos de 3 vs 3. En el juego existen tres tipos de salto, la opción de correr y la posibilidad de usar la barra de Supers para ejecutar los Desesperation Moves (movimientos de desesperación) y los Super Desesperation Moves, los cuales consumen tres barras de energía. En el juego también aparecen los Strikers, con la diferencia de que el Striker depende del (o de los) personaje(s) que uno tenga en reserva. Si al jugador le queda un solo personaje entonces ya no podrá hacer uso del striker.</desc>
+		<image>./images/The King Of Fighters EX 2 - Howling Blood-image.jpg</image>
+		<video>./videos/The King Of Fighters EX 2 - Howling Blood-video.mp4</video>
+		<marquee>./images/The King Of Fighters EX 2 - Howling Blood-marquee.png</marquee>
+		<thumbnail>./images/The King Of Fighters EX 2 - Howling Blood-thumb.png</thumbnail>
+		<fanart>./images/The King Of Fighters EX 2 - Howling Blood-fanart.jpg</fanart>
+		<rating>0.85</rating>
+		<releasedate>20031210T000000</releasedate>
+		<developer>Marvelous Entertainment</developer>
+		<publisher>Acclaim Entertainment</publisher>
+		<genre>Lucha / Versus</genre>
+		<family>The King of Fighters</family>
+		<players>1-2</players>
+		<md5>6be741eea41598baeed52e4dd7ddb9f5</md5>
+		<lang>en</lang>
+		<cheevosHash>6BE741EEA41598BAEED52E4DD7DDB9F5</cheevosHash>
+		<cheevosId>5312</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222008" />
+	</game>
+	<game id="84140">
+		<path>./Medabots AX - Metabee Version [E].gba</path>
+		<name>Medabots AX : Metabee Ver.</name>
+		<desc>Cada cuatro años, los mejores Medafighters del mundo se reúnen en el Torneo Mundial de Robattles. ¡Acompaña a Ikki y Metabee mientras enfrentan a los más duros Medafighters y sus Medabots para demostrar quién es el mejor de todos!Pero cuidado… corre el rumor de que la temible banda de villanos conocida como los Rubberobo planea robar el premio.El trabajo en equipo y la estrategia son esenciales para aspirar a la victoria. Modifica tus Medabots y gana piezas raras y valiosas al vencer en los combates, mejorando así tus posibilidades de éxito. Por otro lado, si pierdes… ¡tu Medabot podría acabar hecho chatarra!
+La versión Metabee incluye Medapiezas y medallas que no están disponibles en la versión Rokusho.</desc>
+		<image>./images/Medabots AX - Metabee Version [E]-image.png</image>
+		<video>./videos/Medabots AX - Metabee Version [E]-video.mp4</video>
+		<marquee>./images/Medabots AX - Metabee Version [E]-marquee.png</marquee>
+		<thumbnail>./images/Medabots AX - Metabee Version [E]-thumb.png</thumbnail>
+		<manual>./manuals/Medabots AX - Metabee Version [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20020625T000000</releasedate>
+		<developer>Natsume</developer>
+		<publisher>Natsume</publisher>
+		<genre>Lucha / 2D</genre>
+		<players>1</players>
+		<md5>f14d377341c6afba46d3db0fabf12062</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>F14D377341C6AFBA46D3DB0FABF12062</cheevosHash>
+		<cheevosId>7365</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222011" />
+	</game>
+	<game id="3947">
+		<path>./Crash Bandicoot 2 N-Tranced [E].gba</path>
+		<name>Crash Bandicoot 2 : N-Tranced</name>
+		<desc>En la profundidad del hiperespacio, Uka Uka se queja de la incompetencia del Doctor Neo Cortex y de como falló estrepitosamente en su intento de reducir la Tierra. Con la confianza de Uka Uka ahora puesta en el Doctor N. Tropy para la tarea de ayudarle en su dominación universal, Tropy ve el futuro como paso de su nuevo plan. Él se ve de pie entre los bandicoots y concluye que para que los bandicoots dejen de frustrar sus planes, la solución es tenerlos de su lado. Para ello, recluta a N. Trance, maestro del hipnotismo.
+
+Mientras tanto, en la isla N. Sanity, Crash duerme mientras sus hermanos, Crunch y Coco, son abducidos por un extraño vórtice. Aku Aku alerta a Crash de la situación y le pide que le traiga un Cristal de poder para que pueda ver que está pasando. Pero cuando lo hace, Crash empieza a ser succionado por otro vórtice. Mientras Aku Aku intenta rescatar a Crash, usa el poder del Cristal y descubre que N. Tropy está detrás de todo.</desc>
+		<image>./images/Crash Bandicoot 2 N-Tranced [E]-image.png</image>
+		<video>./videos/Crash Bandicoot 2 N-Tranced [E]-video.mp4</video>
+		<marquee>./images/Crash Bandicoot 2 N-Tranced [E]-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot 2 N-Tranced [E]-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot 2 N-Tranced [E]-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot 2 N-Tranced [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20031204T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Acción</genre>
+		<family>Crash Bandicoot</family>
+		<players>1-2</players>
+		<md5>03beecd053b2ddf56341a6a981c561fc</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>03BEECD053B2DDF56341A6A981C561FC</cheevosHash>
+		<cheevosId>5535</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222017" />
+	</game>
+	<game id="3946">
+		<path>./Crash Bandicoot - Fusion [E].gba</path>
+		<name>Crash Bandicoot Fusion</name>
+		<desc>En Crash Bandicoot Purple: Ripto's Rampage y Spyro Orange: The Cortex Conspiracy, Dr. Neo Cortex, el némesis de Crash, y Ripto, el némesis de Spyro, se han encontrado accidentalmente a través de portales subterráneos y están decididos a apoderarse de todo el universo. Crash y Spyro deben unirse para descubrir la identidad de la nueva amenaza y salvar al universo de esta trama malvada. En estas aventuras de desplazamiento lateral, puedes conectarte con tres amigos para una variedad de modos multijugador, incluidos Juegos de fiesta, Juegos de apuestas e Intercambio de cartas. Conectar Crash Bandicoot Purple y Spyro Orange te da la opción de desbloquear contenido especial y te permite intercambiar y apostar las cartas con amigos.</desc>
+		<image>./images/Crash Bandicoot - Fusion [E]-image.png</image>
+		<video>./videos/Crash Bandicoot - Fusion [E]-video.mp4</video>
+		<marquee>./images/Crash Bandicoot - Fusion [E]-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot - Fusion [E]-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot - Fusion [E]-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot - Fusion [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20040601T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Vivendi Universal Games</publisher>
+		<genre>Plataformas</genre>
+		<family>Crash Bandicoot</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20241104T224713</lastplayed>
+		<md5>15e37fb594c2dfe85b8b7ba3b7e565bd</md5>
+		<gametime>62</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>15E37FB594C2DFE85B8B7BA3B7E565BD</cheevosHash>
+		<cheevosId>3618</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222021" />
+	</game>
+	<game id="3923">
+		<path>./FIFA 2005 [E].gba</path>
+		<name>FIFA Football 2005</name>
+		<desc>Lanzado solo unos meses después de la Eurocopa 2004, FIFA 2005 trae varias características a la franquicia, como el regreso de una herramienta de creación de jugadores, donde se puede crear un jugador desde cero al personalizar la cara (aunque no es posible definir la textura como En juegos anteriores de EA Sports como NHL 2000, el jugador puede personalizar las características faciales como la forma de los ojos o las mejillas, de manera similar a los juegos de rol como Neverwinter Nights), accesorios y habilidades de juego. También es posible crear todo tipo de competiciones. El modo Carrera también se extendió, permitiendo ahora hasta 15 temporadas y dando al jugador la oportunidad de cambiar el rumbo de un partido simulado en cualquier momento. Este modo es un modo gerencial "ligero", donde el jugador no solo juega, sino que también firma nuevos jugadores y aumenta las habilidades del club en entrenadores, personal médico y otro personal del club).</desc>
+		<image>./images/FIFA 2005 [E]-image.png</image>
+		<video>./videos/FIFA 2005 [E]-video.mp4</video>
+		<marquee>./images/FIFA 2005 [E]-marquee.png</marquee>
+		<thumbnail>./images/FIFA 2005 [E]-thumb.png</thumbnail>
+		<fanart>./images/FIFA 2005 [E]-fanart.jpg</fanart>
+		<rating>0.65</rating>
+		<releasedate>20041008T000000</releasedate>
+		<developer>EA Canada</developer>
+		<publisher>EA Sports</publisher>
+		<genre>Deportes / Fútbol</genre>
+		<family>FIFA</family>
+		<players>1-2</players>
+		<md5>4c5c302d02ecfcd274dae63461a1692b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>4C5C302D02ECFCD274DAE63461A1692B</cheevosHash>
+		<cheevosId>13204</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222027" />
+	</game>
+	<game id="3882">
+		<path>./Crash Bandicoot XS [E].gba</path>
+		<name>Crash Bandicoot XS</name>
+		<desc>Cansado de batallar interminablemente con bandicoots entrometidos, el infame Dr. Neo Cortex encoge la Tierra entera, y Crash y Coco junto con ella, al tamaño de un fruto wumpa. Afortunadamente, Coco inventa una máquina para revertir los efectos, pero necesita cristales de todo el mundo para poder hacerlo. Crash debe recuperar los cristales para ayudar a devolver el planeta entero a su estado natural. Experimenta la mayor aventura de Crash hasta ahora, con modos de juego que van desde el desplazamiento lateral a niveles de persecución en 3D hasta secuencias de combate aéreo estilo "dogfight". Ábrete camino a través de más de 20 enormes niveles y seis escenarios únicos para derrotar a Cortex y salvar el mundo.</desc>
+		<image>./images/Crash Bandicoot XS [E]-image.png</image>
+		<video>./videos/Crash Bandicoot XS [E]-video.mp4</video>
+		<marquee>./images/Crash Bandicoot XS [E]-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot XS [E]-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot XS [E]-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot XS [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20020315T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Disparos</genre>
+		<family>Crash Bandicoot</family>
+		<players>1</players>
+		<md5>b282e479e10aea057e762de7b9d4ca4b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>B282E479E10AEA057E762DE7B9D4CA4B</cheevosHash>
+		<cheevosId>526</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222037" />
+	</game>
+	<game id="3818">
+		<path>./Dragon Ball GT - Transformation.gba</path>
+		<name>Dragon Ball GT : Transformation</name>
+		<desc>Dragon Ball GT: Transformation es un juego de acción para Game Boy Advance basado en el dibujo animado japonés Dragon Ball GT. La transformación sigue la línea argumental de Dragon Ball GT de la Saga del Niño Goku a la Saga del Bebé. Puedes crear tres equipos de personas a partir de siete personajes jugables como Goku, Trunks y Uub, y elegir a quién controlas en medio de una batalla.</desc>
+		<image>./images/Dragon Ball GT - Transformation-image.png</image>
+		<video>./videos/Dragon Ball GT - Transformation-video.mp4</video>
+		<marquee>./images/Dragon Ball GT - Transformation-marquee.png</marquee>
+		<thumbnail>./images/Dragon Ball GT - Transformation-thumb.png</thumbnail>
+		<fanart>./images/Dragon Ball GT - Transformation-fanart.jpg</fanart>
+		<manual>./manuals/Dragon Ball GT - Transformation-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20050902T000000</releasedate>
+		<developer>Webfoot Technologies</developer>
+		<publisher>Atari SA</publisher>
+		<genre>Acción</genre>
+		<family>Dragon Ball</family>
+		<players>1-2</players>
+		<md5>b60abac7fdbf012de5a3c9403ece89e8</md5>
+		<lang>en</lang>
+		<cheevosHash>B60ABAC7FDBF012DE5A3C9403ECE89E8</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222039" />
+	</game>
+	<game id="3952">
+		<path>./Yoshi_s Universal Gravitation [E].gba</path>
+		<name>Yoshi's Universal Gravitation</name>
+		<desc>En su intento por detener las travesuras de Bowser, Hongo, el gran espíritu del libro, lo selló en un libro emergente, junto con la isla de Yoshi, que es donde se encontraba Bowser en ese momento. El espíritu que ama las sorpresas apareció y le dijo al dinosaurio Yoshi que hay una manera de traer de vuelta la isla de Yoshi. Depende de Yoshi salvar el día en Yoshi Topsy-Turvy. El juego se divide en seis capítulos, cada uno de los cuales contiene numerosas etapas. El jugador tendrá que inclinar el mundo (usando el sensor de inclinación) para ayudar a Yoshi a escalar paredes, abrir nuevos caminos y enviar enemigos rodando. Se deben ganar medallas de felicidad, lo que permite al jugador pasar al siguiente capítulo si Yoshi supera con éxito ciertos objetivos que los espíritus le piden. En el camino, Yoshi se transformará en un barco, una pelota y un globo.</desc>
+		<image>./images/Yoshi_s Universal Gravitation [E]-image.jpg</image>
+		<video>./videos/Yoshi_s Universal Gravitation [E]-video.mp4</video>
+		<marquee>./images/Yoshi_s Universal Gravitation [E]-marquee.png</marquee>
+		<thumbnail>./images/Yoshi_s Universal Gravitation [E]-thumb.png</thumbnail>
+		<fanart>./images/Yoshi_s Universal Gravitation [E]-fanart.jpg</fanart>
+		<manual>./manuals/Yoshi_s Universal Gravitation [E]-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Artoon</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Plataformas</genre>
+		<family>Yoshi</family>
+		<players>1</players>
+		<md5>6f16e6a9738e26ef8a54be78350b0cce</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>6F16E6A9738E26EF8A54BE78350B0CCE</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222049" />
+	</game>
+	<game id="3853">
+		<path>./Need for Speed - Most Wanted [E].gba</path>
+		<name>Need for Speed : Most Wanted</name>
+		<desc>Para ser el más buscado necesitarás despistar a la policía, retar a tus amigos y derrotar a tus rivales. Vas a necesitar tomar las decisiones al segundo.</desc>
+		<image>./images/Need for Speed - Most Wanted [E]-image.jpg</image>
+		<video>./videos/Need for Speed - Most Wanted [E]-video.mp4</video>
+		<marquee>./images/Need for Speed - Most Wanted [E]-marquee.png</marquee>
+		<thumbnail>./images/Need for Speed - Most Wanted [E]-thumb.png</thumbnail>
+		<fanart>./images/Need for Speed - Most Wanted [E]-fanart.jpg</fanart>
+		<rating>0.45</rating>
+		<releasedate>20051125T000000</releasedate>
+		<developer>Pocketeers</developer>
+		<publisher>EA Games</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Need for Speed</family>
+		<players>1</players>
+		<md5>0cd601f13be95043eb1bc10e3675f25a</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>0CD601F13BE95043EB1BC10E3675F25A</cheevosHash>
+		<cheevosId>7088</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222052" />
+	</game>
+	<game id="97400">
+		<path>./SpaceTwins.gba</path>
+		<name>Space Twins</name>
+		<desc>¡Únete a los Space Twins en una aventura llena de acción! Con su cautivadora jugabilidad y mecánica única, este título promete transportar a los jugadores a una fascinante odisea espacial. Cambia entre dos protagonistas gemelos, cada uno con habilidades distintas, para superar desafíos y resolver acertijos.</desc>
+		<image>./images/SpaceTwins-image.png</image>
+		<video>./videos/SpaceTwins-video.mp4</video>
+		<marquee>./images/SpaceTwins-marquee.png</marquee>
+		<thumbnail>./images/SpaceTwins-thumb.png</thumbnail>
+		<fanart>./images/SpaceTwins-fanart.jpg</fanart>
+		<releasedate>20030916T000000</releasedate>
+		<developer>9wires</developer>
+		<publisher>9wires</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<md5>e646a696bc968b5dc7ffab48cf9b3c94</md5>
+		<lang>en</lang>
+		<cheevosHash>E646A696BC968B5DC7FFAB48CF9B3C94</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222056" />
+	</game>
+	<game id="4216">
+		<path>./International Superstar Soccer (E).gba</path>
+		<name>International Superstar Soccer</name>
+		<desc>¡El mejor juego de fútbol del mundo se ha vuelto portátil!. Participa en partidos de exhibición, copas internacionales y tandas de penaltis en un intento por convertirte en la mejor nación futbolística del mundo. Elija entre 36 equipos con listas completas de jugadores y establezca sus propias estrategias. Calienta la red mientras desafías al mundo.</desc>
+		<image>./images/International Superstar Soccer (E)-image.jpg</image>
+		<video>./videos/International Superstar Soccer (E)-video.mp4</video>
+		<marquee>./images/International Superstar Soccer (E)-marquee.png</marquee>
+		<thumbnail>./images/International Superstar Soccer (E)-thumb.png</thumbnail>
+		<fanart>./images/International Superstar Soccer (E)-fanart.jpg</fanart>
+		<manual>./manuals/International Superstar Soccer (E)-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20011213T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Konami</publisher>
+		<genre>Deportes / Fútbol</genre>
+		<family>International Superstar Soccer</family>
+		<players>1-2</players>
+		<md5>9fd16478afcab9b41a8779e39a75bd05</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>9FD16478AFCAB9B41A8779E39A75BD05</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222106" />
+	</game>
+	<game id="85018">
+		<path>./Yu-Gi-Oh! - Las cartas sagradas [E].gba</path>
+		<name>Yu-Gi-Oh! The Sacred Cards</name>
+		<desc>Yu-Gi-Oh! Las Cartas Sagradas, tan importante es jugar bien como conseguir las cartas adecuadas. Este RPG te entrega las cartas como armas para enfrentarte a duelistas cada vez más fuertes mientras participas en un torneo organizado por Kaiba Corporation y aspiras a obtener las poderosas Cartas de los Dioses Egipcios. Basado en los eventos del anime, ofrece cientos de cartas, más de cien rivales y numerosos giros inesperados durante la aventura.</desc>
+		<image>./images/Yu-Gi-Oh! - Las cartas sagradas [E]-image.png</image>
+		<video>./videos/Yu-Gi-Oh! - Las cartas sagradas [E]-video.mp4</video>
+		<marquee>./images/Yu-Gi-Oh! - Las cartas sagradas [E]-marquee.png</marquee>
+		<thumbnail>./images/Yu-Gi-Oh! - Las cartas sagradas [E]-thumb.png</thumbnail>
+		<fanart>./images/Yu-Gi-Oh! - Las cartas sagradas [E]-fanart.jpg</fanart>
+		<manual>./manuals/Yu-Gi-Oh! - Las cartas sagradas [E]-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Konami</publisher>
+		<genre>Juego de cartas</genre>
+		<family>Yu-Gi-Oh!</family>
+		<players>1</players>
+		<md5>c43587fca1f7e02f611baab02d26716d</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>C43587FCA1F7E02F611BAAB02D26716D</cheevosHash>
+		<cheevosId>5117</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222130" />
+	</game>
+	<game id="3882">
+		<path>./Crash Bandicoot.gba</path>
+		<name>Crash Bandicoot : The Huge Adventure</name>
+		<desc>Cansado de batallar interminablemente con bandicoots entrometidos, el infame Dr. Neo Cortex encoge la Tierra entera, y Crash y Coco junto con ella, al tamaño de un fruto wumpa. Afortunadamente, Coco inventa una máquina para revertir los efectos, pero necesita cristales de todo el mundo para poder hacerlo. Crash debe recuperar los cristales para ayudar a devolver el planeta entero a su estado natural. Experimenta la mayor aventura de Crash hasta ahora, con modos de juego que van desde el desplazamiento lateral a niveles de persecución en 3D hasta secuencias de combate aéreo estilo "dogfight". Ábrete camino a través de más de 20 enormes niveles y seis escenarios únicos para derrotar a Cortex y salvar el mundo.</desc>
+		<image>./images/Crash Bandicoot-image.png</image>
+		<video>./videos/Crash Bandicoot-video.mp4</video>
+		<marquee>./images/Crash Bandicoot-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20020225T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Disparos</genre>
+		<family>Crash Bandicoot</family>
+		<players>1</players>
+		<md5>32d74527bfe723470c2c5406c325fb59</md5>
+		<lang>en</lang>
+		<cheevosHash>32D74527BFE723470C2C5406C325FB59</cheevosHash>
+		<cheevosId>526</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222137" />
+	</game>
+	<game id="4076">
+		<path>./Driver 2 Advance [E].gba</path>
+		<name>Driver 2 Advance</name>
+		<desc>Ponte tras el volante y vuelve a las calles encarnando a Tanner, el conductor clandestino más rápido del mundo. Ha irrumpido una guerra internacional de bandas y tú estás atrapado en mitad del fuego cruzado. Experimenta todo este nuevo caos urbano mientras esquivas a gangsteres estadounidenses y brasileños.</desc>
+		<image>./images/Driver 2 Advance [E]-image.png</image>
+		<video>./videos/Driver 2 Advance [E]-video.mp4</video>
+		<marquee>./images/Driver 2 Advance [E]-marquee.png</marquee>
+		<thumbnail>./images/Driver 2 Advance [E]-thumb.png</thumbnail>
+		<fanart>./images/Driver 2 Advance [E]-fanart.jpg</fanart>
+		<manual>./manuals/Driver 2 Advance [E]-manual.pdf</manual>
+		<rating>0.55</rating>
+		<releasedate>20021022T000000</releasedate>
+		<developer>Sennari Interactive</developer>
+		<publisher>Atari SA</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Driver</family>
+		<players>1</players>
+		<playcount>2</playcount>
+		<lastplayed>20240720T141142</lastplayed>
+		<md5>ffb604e9eeb740298b2ba32fcd7f17c8</md5>
+		<gametime>1193</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>FFB604E9EEB740298B2BA32FCD7F17C8</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222143" />
+	</game>
+	<game id="4187">
+		<path>./Bruce Lee - Return Of The Legend [E].gba</path>
+		<name>Bruce Lee : Return of the Legend</name>
+		<desc>¡El legendario Bruce Lee está de regreso como Hai Feng! Domina los puños de furia de Bruce, el nunchaku y docenas de movimientos increíbles mientras viajas por todo el mundo a lugares de misterio e intriga en esta épica aventura de artes marciales. Usa el entorno a tu favor, esquiva a tus enemigos escalando paredes, lucha como el Maestro con múltiples ataques combinados y potenciadores.</desc>
+		<image>./images/Bruce Lee - Return Of The Legend [E]-image.jpg</image>
+		<video>./videos/Bruce Lee - Return Of The Legend [E]-video.mp4</video>
+		<marquee>./images/Bruce Lee - Return Of The Legend [E]-marquee.png</marquee>
+		<thumbnail>./images/Bruce Lee - Return Of The Legend [E]-thumb.png</thumbnail>
+		<fanart>./images/Bruce Lee - Return Of The Legend [E]-fanart.jpg</fanart>
+		<rating>0.8</rating>
+		<releasedate>20030328T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Universal Interactive</publisher>
+		<genre>Acción</genre>
+		<family>Bruce Lee</family>
+		<players>1</players>
+		<md5>bd34635cf119a77c121bbf005b3ddfbe</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>BD34635CF119A77C121BBF005B3DDFBE</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222146" />
+	</game>
+	<game id="4075">
+		<path>./Quieres Ser Millonario [E].gba</path>
+		<name>Who Wants to Be a Millionaire</name>
+		<desc>El presentador Chris Tarrant plantea las preguntas en esta versión británica de la exitosa serie de videojuegos. Incluye todas las líneas de vida clásicas (50/50, pregúntale a la audiencia, llama a un amigo), modos de juego multijugador y cientos de preguntas desafiantes.</desc>
+		<image>./images/Quieres Ser Millonario [E]-image.png</image>
+		<video>./videos/Quieres Ser Millonario [E]-video.mp4</video>
+		<marquee>./images/Quieres Ser Millonario [E]-marquee.png</marquee>
+		<thumbnail>./images/Quieres Ser Millonario [E]-thumb.png</thumbnail>
+		<rating>0.65</rating>
+		<releasedate>20021018T000000</releasedate>
+		<developer>Hothouse Creations</developer>
+		<publisher>Zoo Digital Publishing</publisher>
+		<genre>Puzzle</genre>
+		<family>Who Wants to be a Millionaire</family>
+		<players>1</players>
+		<playcount>1</playcount>
+		<lastplayed>20240720T143449</lastplayed>
+		<md5>4c67c2e4202fcf805e3bb006853ca677</md5>
+		<gametime>199</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>4C67C2E4202FCF805E3BB006853CA677</cheevosHash>
+		<scrap name="ScreenScraper" date="20260405T222149" />
+	</game>
+	<game id="84616">
+		<path>./Los Sims - Bustin_ Out [E].gba</path>
+		<name>The Sims : Bustin' Out</name>
+		<desc>En esta ocasión, los Sims regresan a las consolas y, esta vez, salen de casa para explorar nuevos lugares de la ciudad. Los jugadores pueden elegir entre varias carreras nuevas y, a medida que avanzan, desbloquear y coleccionar más de cien objetos y gestos sociales exclusivos de consola. Interactúa con más de 25 personajes extravagantes y progresa en una docena de profesiones. El juego incluye un modo para dos jugadores y compatibilidad con tarjetas de memoria para llevar tus Sims a casa de un amigo.</desc>
+		<image>./images/Los Sims - Bustin_ Out [E]-image.jpg</image>
+		<video>./videos/Los Sims - Bustin_ Out [E]-video.mp4</video>
+		<marquee>./images/Los Sims - Bustin_ Out [E]-marquee.png</marquee>
+		<thumbnail>./images/Los Sims - Bustin_ Out [E]-thumb.png</thumbnail>
+		<fanart>./images/Los Sims - Bustin_ Out [E]-fanart.jpg</fanart>
+		<manual>./manuals/Los Sims - Bustin_ Out [E]-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20031219T000000</releasedate>
+		<developer>Griptonite Games</developer>
+		<publisher>EA Games</publisher>
+		<genre>Simulación / Vida</genre>
+		<family>The Sims</family>
+		<players>1</players>
+		<md5>e429ce307fe06dbcd7724552ff0339d7</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>E429CE307FE06DBCD7724552FF0339D7</cheevosHash>
+		<cheevosId>6184</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222211" />
+	</game>
+	<game id="3946">
+		<path>./Crash Bandicoot - Purple Ripto_s Rampage.GBA</path>
+		<name>Crash Bandicoot Purple : Ripto's Rampage</name>
+		<desc>En Crash Bandicoot Purple: Ripto's Rampage y Spyro Orange: The Cortex Conspiracy, Dr. Neo Cortex, el némesis de Crash, y Ripto, el némesis de Spyro, se han encontrado accidentalmente a través de portales subterráneos y están decididos a apoderarse de todo el universo. Crash y Spyro deben unirse para descubrir la identidad de la nueva amenaza y salvar al universo de esta trama malvada. En estas aventuras de desplazamiento lateral, puedes conectarte con tres amigos para una variedad de modos multijugador, incluidos Juegos de fiesta, Juegos de apuestas e Intercambio de cartas. Conectar Crash Bandicoot Purple y Spyro Orange te da la opción de desbloquear contenido especial y te permite intercambiar y apostar las cartas con amigos.</desc>
+		<image>./images/Crash Bandicoot - Purple Ripto_s Rampage-image.png</image>
+		<video>./videos/Crash Bandicoot - Purple Ripto_s Rampage-video.mp4</video>
+		<marquee>./images/Crash Bandicoot - Purple Ripto_s Rampage-marquee.png</marquee>
+		<thumbnail>./images/Crash Bandicoot - Purple Ripto_s Rampage-thumb.png</thumbnail>
+		<fanart>./images/Crash Bandicoot - Purple Ripto_s Rampage-fanart.jpg</fanart>
+		<manual>./manuals/Crash Bandicoot - Purple Ripto_s Rampage-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>20040601T000000</releasedate>
+		<developer>Vicarious Vision</developer>
+		<publisher>Vivendi Universal Games</publisher>
+		<genre>Plataformas</genre>
+		<family>Crash Bandicoot</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20241104T224737</lastplayed>
+		<md5>a9c93a07964aa816a8e226ae0c735a41</md5>
+		<lang>en</lang>
+		<cheevosHash>A9C93A07964AA816A8E226AE0C735A41</cheevosHash>
+		<cheevosId>3618</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222219" />
+	</game>
+	<game id="3790">
+		<path>./Mario Kart - Super Circuit [E].gba</path>
+		<name>Mario Kart : Super Circuit</name>
+		<desc>¡Todos tus personajes favoritos de carreras de karts están de vuelta y listos para acelerar! En Game Boy Advance te esperan 20 pistas nuevas, cargadas de potenciadores clásicos y preparadas para el tipo de carreras frenéticas que solo Mario Kart: Super Circuit puede ofrecer. ¡Es hora de quemar goma en el Gran Premio, desafiar a tus amigos, competir con tu propio fantasma, enfrentarte en modo batalla y sentir el poder en la palma de tu mano!</desc>
+		<image>./images/Mario Kart - Super Circuit [E]-image.jpg</image>
+		<video>./videos/Mario Kart - Super Circuit [E]-video.mp4</video>
+		<marquee>./images/Mario Kart - Super Circuit [E]-marquee.png</marquee>
+		<thumbnail>./images/Mario Kart - Super Circuit [E]-thumb.png</thumbnail>
+		<fanart>./images/Mario Kart - Super Circuit [E]-fanart.jpg</fanart>
+		<manual>./manuals/Mario Kart - Super Circuit [E]-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>20010827T000000</releasedate>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Carreras, Conducción</genre>
+		<family>Mario Kart</family>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20260509T002622</lastplayed>
+		<crc32>20025842</crc32>
+		<md5>f99fb545ac65126e9956a7718c30d6a3</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>F99FB545AC65126E9956A7718C30D6A3</cheevosHash>
+		<cheevosId>533</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T033814" />
+	</game>
+	<game id="3784">
+		<path>./Dragon Ball Z - Advance adventure  [E].gba</path>
+		<name>Dragon Ball : Advanced Adventure</name>
+		<desc>Únete a Goku en su primera aventura épica mientras defiende la tierra del implacable Ejército de la Cinta Roja. Comienza su camino hacia el poder y ayuda a convertir a un chico común en el campeón definitivo.</desc>
+		<genre>Acción / Aventura</genre>
+		<image>./images/Dragon Ball Z - Advance adventure  [E]-image.jpg</image>
+		<video>./videos/Dragon Ball Z - Advance adventure  [E]-video.mp4</video>
+		<marquee>./images/Dragon Ball Z - Advance adventure  [E]-marquee.png</marquee>
+		<thumbnail>./images/Dragon Ball Z - Advance adventure  [E]-thumb.png</thumbnail>
+		<fanart>./images/Dragon Ball Z - Advance adventure  [E]-fanart.jpg</fanart>
+		<rating>0.8</rating>
+		<releasedate>20060606T000000</releasedate>
+		<developer>Dimps</developer>
+		<publisher>Bandai</publisher>
+		<family>Dragon Ball</family>
+		<players>1-2</players>
+		<playcount>14</playcount>
+		<lastplayed>20261121T170239</lastplayed>
+		<md5>cb14df09ea41694532a9327510bb28c1</md5>
+		<gametime>14579</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>CB14DF09EA41694532A9327510BB28C1</cheevosHash>
+		<cheevosId>1376</cheevosId>
+		<scrap name="ScreenScraper" date="20260405T222002" />
+	</game>
+	<game id="3819">
+		<path>./Mario Tennis Power Tour [E].gba</path>
+		<name>Mario Power Tennis</name>
+		<desc>Los protagonistas tendrán que pasar por los retos de la Liga Alevín, la Liga Juvenil, la Liga Profesional, el Open Isla y el Torneo Peach, y durante ese reto tendrán que incrementar su nivel y se puede hacer en las canchas de entrenamiento donde maestros enseñarán formas de jugar a tenis, en el Centro de Entrenamiento donde hay minijuegos para incrementar el nivel, además, con las reglas de los power shots, los personajes tendrán que entrenarse en nuevos minijuegos para obtener los Golpes Especiales que le ayudarán en la historia, cada vez que avanza en la historia, se abrirán nuevos minijuegos para obtener nuevos Golpes Especiales.</desc>
+		<genre>Deportes / Tenis</genre>
+		<image>./images/Mario Tennis Power Tour [E]-image.jpg</image>
+		<video>./videos/Mario Tennis Power Tour [E]-video.mp4</video>
+		<marquee>./images/Mario Tennis Power Tour [E]-marquee.png</marquee>
+		<thumbnail>./images/Mario Tennis Power Tour [E]-thumb.png</thumbnail>
+		<fanart>./images/Mario Tennis Power Tour [E]-fanart.jpg</fanart>
+		<manual>./manuals/Mario Tennis Power Tour [E]-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>20051118T000000</releasedate>
+		<developer>Camelot Software</developer>
+		<publisher>Nintendo</publisher>
+		<players>1-4</players>
+		<playcount>1</playcount>
+		<lastplayed>20261121T170625</lastplayed>
+		<md5>928c0bd4cf82b3fd6f34b53d4fd02e69</md5>
+		<gametime>196</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<cheevosHash>928C0BD4CF82B3FD6F34B53D4FD02E69</cheevosHash>
+		<cheevosId>2171</cheevosId>
+		<scrap name="ScreenScraper" date="20240424T034150" />
+	</game>
+</gameList>
